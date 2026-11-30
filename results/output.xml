@@ -1,292 +1,156 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.5.1 (Python 3.11.9 on win32)" generated="2026-11-06T22:45:18.876857" rpa="false" schemaversion="5">
-<suite id="s1" name="Test Swaglabs" source="C:\Users\Mr. Racist\robot-framework\tests\test_swaglabs.robot">
-<test id="s1-t1" name="TC-01: Successful Login With Standard User" line="7">
-<kw name="Open Swag Labs" owner="common" type="SETUP">
+<robot generator="Robot 7.5.1 (Python 3.11.9 on win32)" generated="2026-11-30T17:50:50.933378" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\Mr. Racist\robot-framework\tests">
+<suite id="s1-s1" name="Login" source="C:\Users\Mr. Racist\robot-framework\tests\login.robot">
+<test id="s1-s1-t1" name="TC-01 Positive: Successful Login With Standard User" line="7">
+<kw name="Open Swag Labs Browser" owner="common_keywords" type="SETUP">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:19.199704" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
-<arg>${URL}</arg>
-<arg>${BROWSER}</arg>
+<msg time="2026-11-30T17:50:52.302016" level="FAIL">Variable '${URL}' not found.</msg>
+<arg>${URL}${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-11-06T22:45:19.199704" elapsed="1.362037"/>
+<status status="FAIL" start="2026-11-30T17:50:52.302016" elapsed="0.000000">Variable '${URL}' not found.</status>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2026-11-06T22:45:20.561741" elapsed="0.035699"/>
+<status status="NOT RUN" start="2026-11-30T17:50:52.302016" elapsed="0.000000"/>
 </kw>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-11-06T22:45:20.597440" elapsed="0.001002"/>
+<status status="NOT RUN" start="2026-11-30T17:50:52.303021" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-11-06T22:45:19.199704" elapsed="1.398738"/>
-</kw>
-<kw name="Login With Credentials" owner="common">
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:20.598442" level="INFO">Typing text 'standard_user' into text field 'css:[data-test="username"]'.</msg>
-<arg>css:[data-test="username"]</arg>
-<arg>${username}</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:20.598442" elapsed="0.062381"/>
-</kw>
-<kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:20.661828" level="INFO">Typing password into text field 'css:[data-test="password"]'.</msg>
-<msg time="2026-11-06T22:45:20.677791" level="INFO">Temporally setting log level to: NONE</msg>
-<arg>css:[data-test="password"]</arg>
-<arg>${password}</arg>
-<doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:20.661828" elapsed="0.041249"/>
-</kw>
-<kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:20.704082" level="INFO">Clicking button 'css:[data-test="login-button"]'.</msg>
-<arg>css:[data-test="login-button"]</arg>
-<doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:20.703077" elapsed="0.046735"/>
-</kw>
-<arg>${USER_VALID}</arg>
-<arg>${PASSWORD}</arg>
-<status status="PASS" start="2026-11-06T22:45:20.598442" elapsed="0.151370"/>
-</kw>
-<kw name="Location Should Contain" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:20.777769" level="INFO">Current location contains 'inventory.html'.</msg>
-<arg>inventory.html</arg>
-<doc>Verifies that the current URL contains ``expected``.</doc>
-<status status="PASS" start="2026-11-06T22:45:20.749812" elapsed="0.027957"/>
-</kw>
-<kw name="Element Should Be Visible" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:20.789538" level="INFO">Element 'css:.inventory_list' is displayed.</msg>
-<arg>css:.inventory_list</arg>
-<doc>Verifies that the element identified by ``locator`` is visible.</doc>
-<status status="PASS" start="2026-11-06T22:45:20.778273" elapsed="0.011265"/>
+<status status="FAIL" start="2026-11-30T17:50:52.300462" elapsed="0.002559">Variable '${URL}' not found.</status>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-11-06T22:45:20.789538" elapsed="2.113434"/>
+<status status="PASS" start="2026-11-30T17:50:52.303021" elapsed="0.000000"/>
 </kw>
-<doc>Verify valid credentials navigate to inventory</doc>
-<status status="PASS" start="2026-11-06T22:45:19.198131" elapsed="3.704841"/>
+<doc>Verify valid credentials navigate to the inventory catalog</doc>
+<tag>positive</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-11-30T17:50:52.300462" elapsed="0.003063">Setup failed:
+Variable '${URL}' not found.</status>
 </test>
-<test id="s1-t2" name="TC-02: Error Displayed For Locked Out User" line="13">
-<kw name="Open Swag Labs" owner="common" type="SETUP">
+<test id="s1-s1-t2" name="TC-02 Negative: Error Displayed For Locked Out User" line="14">
+<kw name="Open Swag Labs Browser" owner="common_keywords" type="SETUP">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:22.904601" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
-<arg>${URL}</arg>
-<arg>${BROWSER}</arg>
+<msg time="2026-11-30T17:50:52.304528" level="FAIL">Variable '${URL}' not found.</msg>
+<arg>${URL}${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-11-06T22:45:22.904601" elapsed="1.174809"/>
+<status status="FAIL" start="2026-11-30T17:50:52.303525" elapsed="0.001003">Variable '${URL}' not found.</status>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2026-11-06T22:45:24.079914" elapsed="0.019353"/>
+<status status="NOT RUN" start="2026-11-30T17:50:52.304528" elapsed="0.000000"/>
 </kw>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-11-06T22:45:24.099267" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-11-30T17:50:52.304528" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-11-06T22:45:22.902972" elapsed="1.196295"/>
-</kw>
-<kw name="Login With Credentials" owner="common">
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:24.100831" level="INFO">Typing text 'locked_out_user' into text field 'css:[data-test="username"]'.</msg>
-<arg>css:[data-test="username"]</arg>
-<arg>${username}</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:24.100831" elapsed="0.059457"/>
-</kw>
-<kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:24.160288" level="INFO">Typing password into text field 'css:[data-test="password"]'.</msg>
-<msg time="2026-11-06T22:45:24.176787" level="INFO">Temporally setting log level to: NONE</msg>
-<arg>css:[data-test="password"]</arg>
-<arg>${password}</arg>
-<doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:24.160288" elapsed="0.043522"/>
-</kw>
-<kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:24.203810" level="INFO">Clicking button 'css:[data-test="login-button"]'.</msg>
-<arg>css:[data-test="login-button"]</arg>
-<doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:24.203810" elapsed="0.044553"/>
-</kw>
-<arg>${USER_LOCKED}</arg>
-<arg>${PASSWORD}</arg>
-<status status="PASS" start="2026-11-06T22:45:24.099267" elapsed="0.149096"/>
-</kw>
-<kw name="Element Text Should Be" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:24.248363" level="INFO">Verifying element 'css:[data-test="error"]' contains exact text 'Epic sadface: Sorry, this user has been locked out.'.</msg>
-<arg>css:[data-test="error"]</arg>
-<arg>Epic sadface: Sorry, this user has been locked out.</arg>
-<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
-<status status="PASS" start="2026-11-06T22:45:24.248363" elapsed="0.011330"/>
+<status status="FAIL" start="2026-11-30T17:50:52.303525" elapsed="0.001003">Variable '${URL}' not found.</status>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-11-06T22:45:24.259693" elapsed="2.123608"/>
+<status status="PASS" start="2026-11-30T17:50:52.304528" elapsed="0.000000"/>
 </kw>
-<doc>Verify appropriate banner for locked account</doc>
-<status status="PASS" start="2026-11-06T22:45:22.902972" elapsed="3.480329"/>
+<doc>Verify locked account displays appropriate error banner</doc>
+<tag>negative</tag>
+<tag>regression</tag>
+<status status="FAIL" start="2026-11-30T17:50:52.303525" elapsed="0.001003">Setup failed:
+Variable '${URL}' not found.</status>
 </test>
-<test id="s1-t3" name="TC-03: Add Product To Cart And Verify Badge" line="18">
-<kw name="Open Swag Labs" owner="common" type="SETUP">
+<test id="s1-s1-t3" name="TC-03 Negative: Empty Credentials Show Required Error" line="21">
+<kw name="Open Swag Labs Browser" owner="common_keywords" type="SETUP">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:26.384861" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
-<arg>${URL}</arg>
-<arg>${BROWSER}</arg>
+<msg time="2026-11-30T17:50:52.306080" level="FAIL">Variable '${URL}' not found.</msg>
+<arg>${URL}${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-11-06T22:45:26.384861" elapsed="1.141962"/>
+<status status="FAIL" start="2026-11-30T17:50:52.306080" elapsed="0.000000">Variable '${URL}' not found.</status>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2026-11-06T22:45:27.526823" elapsed="0.027455"/>
+<status status="NOT RUN" start="2026-11-30T17:50:52.306080" elapsed="0.000000"/>
 </kw>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-11-06T22:45:27.554278" elapsed="0.001535"/>
+<status status="NOT RUN" start="2026-11-30T17:50:52.306080" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-11-06T22:45:26.383301" elapsed="1.172512"/>
-</kw>
-<kw name="Login With Credentials" owner="common">
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:27.555813" level="INFO">Typing text 'standard_user' into text field 'css:[data-test="username"]'.</msg>
-<arg>css:[data-test="username"]</arg>
-<arg>${username}</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:27.555813" elapsed="0.057057"/>
-</kw>
-<kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:27.612870" level="INFO">Typing password into text field 'css:[data-test="password"]'.</msg>
-<msg time="2026-11-06T22:45:27.628836" level="INFO">Temporally setting log level to: NONE</msg>
-<arg>css:[data-test="password"]</arg>
-<arg>${password}</arg>
-<doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:27.612870" elapsed="0.042617"/>
-</kw>
-<kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:27.655991" level="INFO">Clicking button 'css:[data-test="login-button"]'.</msg>
-<arg>css:[data-test="login-button"]</arg>
-<doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:27.655991" elapsed="0.044283"/>
-</kw>
-<arg>${USER_VALID}</arg>
-<arg>${PASSWORD}</arg>
-<status status="PASS" start="2026-11-06T22:45:27.555813" elapsed="0.144461"/>
-</kw>
-<kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:27.701280" level="INFO">Clicking button 'css:[data-test="add-to-cart-sauce-labs-backpack"]'.</msg>
-<arg>css:[data-test="add-to-cart-sauce-labs-backpack"]</arg>
-<doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:27.700274" elapsed="0.067989"/>
-</kw>
-<kw name="Element Text Should Be" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:27.768263" level="INFO">Verifying element 'css:.shopping_cart_badge' contains exact text '1'.</msg>
-<arg>css:.shopping_cart_badge</arg>
-<arg>1</arg>
-<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
-<status status="PASS" start="2026-11-06T22:45:27.768263" elapsed="0.012021"/>
+<status status="FAIL" start="2026-11-30T17:50:52.304528" elapsed="0.001552">Variable '${URL}' not found.</status>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-11-06T22:45:27.780284" elapsed="2.118014"/>
+<status status="PASS" start="2026-11-30T17:50:52.306080" elapsed="0.001005"/>
 </kw>
-<doc>Verify cart counter increments when adding an item</doc>
-<status status="PASS" start="2026-11-06T22:45:26.383301" elapsed="3.514997"/>
+<doc>Verify submitting empty login form shows username error</doc>
+<tag>negative</tag>
+<status status="FAIL" start="2026-11-30T17:50:52.304528" elapsed="0.002557">Setup failed:
+Variable '${URL}' not found.</status>
 </test>
-<test id="s1-t4" name="TC-04: Remove Item From Cart" line="24">
-<kw name="Open Swag Labs" owner="common" type="SETUP">
+<test id="s1-s1-t4" name="TC-04 Positive: Logout Via Sidebar Menu" line="28">
+<kw name="Open Swag Labs Browser" owner="common_keywords" type="SETUP">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:29.899386" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
-<arg>${URL}</arg>
-<arg>${BROWSER}</arg>
+<msg time="2026-11-30T17:50:52.307589" level="FAIL">Variable '${URL}' not found.</msg>
+<arg>${URL}${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-11-06T22:45:29.899386" elapsed="1.162725"/>
+<status status="FAIL" start="2026-11-30T17:50:52.307589" elapsed="0.000000">Variable '${URL}' not found.</status>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2026-11-06T22:45:31.062615" elapsed="0.029423"/>
+<status status="NOT RUN" start="2026-11-30T17:50:52.307589" elapsed="0.000000"/>
 </kw>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-11-06T22:45:31.093041" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-11-30T17:50:52.307589" elapsed="0.001005"/>
 </kw>
-<status status="PASS" start="2026-11-06T22:45:29.899386" elapsed="1.193655"/>
-</kw>
-<kw name="Login With Credentials" owner="common">
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:31.094616" level="INFO">Typing text 'standard_user' into text field 'css:[data-test="username"]'.</msg>
-<arg>css:[data-test="username"]</arg>
-<arg>${username}</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:31.093041" elapsed="0.059996"/>
-</kw>
-<kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:31.153037" level="INFO">Typing password into text field 'css:[data-test="password"]'.</msg>
-<msg time="2026-11-06T22:45:31.180834" level="INFO">Temporally setting log level to: NONE</msg>
-<arg>css:[data-test="password"]</arg>
-<arg>${password}</arg>
-<doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:31.153037" elapsed="0.055063"/>
-</kw>
-<kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:31.208100" level="INFO">Clicking button 'css:[data-test="login-button"]'.</msg>
-<arg>css:[data-test="login-button"]</arg>
-<doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:31.208100" elapsed="0.043894"/>
-</kw>
-<arg>${USER_VALID}</arg>
-<arg>${PASSWORD}</arg>
-<status status="PASS" start="2026-11-06T22:45:31.093041" elapsed="0.158953"/>
-</kw>
-<kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:31.251994" level="INFO">Clicking button 'css:[data-test="add-to-cart-sauce-labs-backpack"]'.</msg>
-<arg>css:[data-test="add-to-cart-sauce-labs-backpack"]</arg>
-<doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:31.251994" elapsed="0.070729"/>
-</kw>
-<kw name="Click Link" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:31.322723" level="INFO">Clicking link 'css:[data-test="shopping-cart-link"]'.</msg>
-<arg>css:[data-test="shopping-cart-link"]</arg>
-<doc>Clicks a link identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:31.322723" elapsed="0.036522"/>
-</kw>
-<kw name="Location Should Contain" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:31.362376" level="INFO">Current location contains 'cart.html'.</msg>
-<arg>cart.html</arg>
-<doc>Verifies that the current URL contains ``expected``.</doc>
-<status status="PASS" start="2026-11-06T22:45:31.359245" elapsed="0.003131"/>
-</kw>
-<kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:31.363931" level="INFO">Clicking button 'css:[data-test="remove-sauce-labs-backpack"]'.</msg>
-<arg>css:[data-test="remove-sauce-labs-backpack"]</arg>
-<doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-06T22:45:31.362376" elapsed="0.037693"/>
-</kw>
-<kw name="Page Should Not Contain Element" owner="SeleniumLibrary">
-<msg time="2026-11-06T22:45:36.429593" level="INFO">Current page does not contain element 'css:.shopping_cart_badge'.</msg>
-<arg>css:.shopping_cart_badge</arg>
-<doc>Verifies that element ``locator`` is not found on the current page.</doc>
-<status status="PASS" start="2026-11-06T22:45:31.400069" elapsed="5.029524"/>
+<status status="FAIL" start="2026-11-30T17:50:52.307589" elapsed="0.001005">Variable '${URL}' not found.</status>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-11-06T22:45:36.429593" elapsed="2.136180"/>
+<status status="PASS" start="2026-11-30T17:50:52.308594" elapsed="0.000000"/>
 </kw>
-<doc>Verify removing an item decrements the cart</doc>
-<status status="PASS" start="2026-11-06T22:45:29.898868" elapsed="8.666905"/>
+<doc>Verify user can log out from the burger menu</doc>
+<tag>menu</tag>
+<tag>positive</tag>
+<status status="FAIL" start="2026-11-30T17:50:52.307589" elapsed="0.001005">Setup failed:
+Variable '${URL}' not found.</status>
 </test>
-<status status="PASS" start="2026-11-06T22:45:18.878368" elapsed="19.688482"/>
+<status status="FAIL" start="2026-11-30T17:50:51.057192" elapsed="1.251908"/>
+</suite>
+<status status="FAIL" start="2026-11-30T17:50:50.934938" elapsed="1.374162"/>
 </suite>
 <statistics>
 <total>
-<stat pass="4" fail="0" skip="0">All Tests</stat>
+<stat pass="0" fail="4" skip="0">All Tests</stat>
 </total>
 <tag>
+<stat pass="0" fail="1" skip="0">menu</stat>
+<stat pass="0" fail="2" skip="0">negative</stat>
+<stat pass="0" fail="2" skip="0">positive</stat>
+<stat pass="0" fail="1" skip="0">regression</stat>
+<stat pass="0" fail="1" skip="0">smoke</stat>
 </tag>
 <suite>
-<stat name="Test Swaglabs" id="s1" pass="4" fail="0" skip="0">Test Swaglabs</stat>
+<stat name="Tests" id="s1" pass="0" fail="4" skip="0">Tests</stat>
+<stat name="Login" id="s1-s1" pass="0" fail="4" skip="0">Tests.Login</stat>
 </suite>
 </statistics>
 <errors>
+<msg time="2026-11-30T17:50:51.060213" level="ERROR">Error in file 'C:\Users\Mr. Racist\robot-framework\resources\common_keywords.robot' on line 12: Creating keyword 'Login With Credentials' failed: Invalid argument specification: Invalid argument syntax '${username}${password}'.</msg>
+<msg time="2026-11-30T17:50:52.297900" level="ERROR">Error in file 'C:\Users\Mr. Racist\robot-framework\variables\test_variables.robot' on line 2: Setting variable '\${URL}' failed: Invalid variable name '\${URL}'.</msg>
+<msg time="2026-11-30T17:50:52.297900" level="ERROR">Error in file 'C:\Users\Mr. Racist\robot-framework\variables\test_variables.robot' on line 3: Setting variable '\${BROWSER}' failed: Invalid variable name '\${BROWSER}'.</msg>
+<msg time="2026-11-30T17:50:52.297900" level="ERROR">Error in file 'C:\Users\Mr. Racist\robot-framework\variables\test_variables.robot' on line 6: Setting variable '\${VALID_USER}' failed: Invalid variable name '\${VALID_USER}'.</msg>
+<msg time="2026-11-30T17:50:52.298904" level="ERROR">Error in file 'C:\Users\Mr. Racist\robot-framework\variables\test_variables.robot' on line 13: Setting variable '\${INPUT_USERNAME}' failed: Invalid variable name '\${INPUT_USERNAME}'.</msg>
+<msg time="2026-11-30T17:50:52.298904" level="ERROR">Error in file 'C:\Users\Mr. Racist\robot-framework\variables\test_variables.robot' on line 14: Setting variable '\${INPUT_PASSWORD}' failed: Invalid variable name '\${INPUT_PASSWORD}'.</msg>
+<msg time="2026-11-30T17:50:52.298904" level="ERROR">Error in file 'C:\Users\Mr. Racist\robot-framework\variables\test_variables.robot' on line 15: Setting variable '\${BTN_LOGIN}' failed: Invalid variable name '\${BTN_LOGIN}'.</msg>
+<msg time="2026-11-30T17:50:52.298904" level="ERROR">Error in file 'C:\Users\Mr. Racist\robot-framework\variables\test_variables.robot' on line 16: Setting variable '\${ERROR_BANNER}' failed: Invalid variable name '\${ERROR_BANNER}'.</msg>
+<msg time="2026-11-30T17:50:52.298904" level="ERROR">Error in file 'C:\Users\Mr. Racist\robot-framework\variables\test_variables.robot' on line 18: Setting variable '\${BTN_REMOVE_BACKPACK}' failed: Invalid variable name '\${BTN_REMOVE_BACKPACK}'.</msg>
+<msg time="2026-11-30T17:50:52.298904" level="ERROR">Error in file 'C:\Users\Mr. Racist\robot-framework\variables\test_variables.robot' on line 19: Setting variable '\${LINK_CART}' failed: Invalid variable name '\${LINK_CART}'.</msg>
+<msg time="2026-11-30T17:50:52.298904" level="ERROR">Error in file 'C:\Users\Mr. Racist\robot-framework\variables\test_variables.robot' on line 20: Setting variable '\${CART_BADGE}' failed: Invalid variable name '\${CART_BADGE}'.</msg>
+<msg time="2026-11-30T17:50:52.298904" level="ERROR">Error in file 'C:\Users\Mr. Racist\robot-framework\variables\test_variables.robot' on line 17: Setting variable '${INVENTORY_LIST}' failed: Variable '${BTN_ADD_BACKPACK}' not found.</msg>
+<msg time="2026-11-30T17:50:52.298904" level="ERROR">Error in file 'C:\Users\Mr. Racist\robot-framework\variables\test_variables.robot' on line 10: Setting variable '${LOCKED_ERROR_MSG}' failed: Variable '${EXPECTED_CART_COUNT}' not found.</msg>
+<msg time="2026-11-30T17:50:52.298904" level="ERROR">Error in file 'C:\Users\Mr. Racist\robot-framework\variables\test_variables.robot' on line 7: Setting variable '${LOCKED_USER}' failed: Variable '${PASSWORD}' not found.</msg>
 </errors>
 </robot>
