@@ -23,7 +23,7 @@ TC-03 Negative: Empty Credentials Show Required Error
     [Tags]    negative
     Login With Credentials    ${EMPTY}    ${EMPTY}
     Element Should Be Visible    ${ERROR_BANNER}
-    Element Text Should Contain    ${ERROR_BANNER}    Username is required
+    Element Should Contain    ${ERROR_BANNER}    Username is required
 
 TC-04 Positive: Logout Via Sidebar Menu
     [Documentation]    Verify user can log out from the burger menu
