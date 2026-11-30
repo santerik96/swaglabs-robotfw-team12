@@ -1,438 +1,283 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.5.1 (Python 3.15.1 on win32)" generated="2026-11-30T19:58:50.077105" rpa="false" schemaversion="5">
-<suite id="s1" name="Catalog" source="C:\Users\fredi\Documents\VSC\swaglabs-robotfw-team12\tests\catalog.robot">
-<test id="s1-t1" name="TC-08 Positive: Sort Products By Price Low To High" line="9">
-<kw name="Open Swag Labs Browser" owner="common_keywords" type="SETUP">
+<robot generator="Robot 7.5.1 (Python 3.11.9 on win32)" generated="2026-12-01T00:05:18.109486" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\Mr. Racist\robot-framework\tests">
+<suite id="s1-s1" name="Cart And Checkout" source="C:\Users\Mr. Racist\robot-framework\tests\cart_and_checkout.robot">
+<test id="s1-s1-t1" name="TC-09 Positive: Add Product To Cart And Verify Badge Counter" line="11">
+<kw name="Open Browser And Login As Standard User" owner="cart_checkout_keywords" type="SETUP">
+<kw name="Open Swag Labs Browser" owner="common_keywords">
 <if>
 <branch type="IF" condition="${HEADLESS}">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:58:50.221308" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
-<msg time="2026-11-30T19:59:17.072483" level="WARN">Unable to configure the Chrome sandbox: setup.exe exited with exit code: 78</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <arg>options=add_argument("--headless=new");add_argument("--window-size=1920,1080");add_argument("--no-sandbox")</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-11-30T19:58:50.221175" elapsed="28.110799"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.089199" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-11-30T19:58:50.220826" elapsed="28.111321"/>
+<msg time="2026-12-01T00:05:20.089199" level="FAIL">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</msg>
+<status status="FAIL" start="2026-12-01T00:05:20.087685" elapsed="0.001514">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </branch>
 <branch type="ELSE">
 <kw name="Open Browser" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:18.332409" elapsed="0.000017"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.089704" elapsed="0.000000"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:18.332476" elapsed="0.000011"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.089704" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-11-30T19:59:18.332220" elapsed="0.000281"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.089704" elapsed="0.000531"/>
 </branch>
-<status status="PASS" start="2026-11-30T19:58:50.220810" elapsed="28.111707"/>
+<status status="FAIL" start="2026-12-01T00:05:20.087685" elapsed="0.002550">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </if>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.332564" elapsed="0.000582"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.090235" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-11-30T19:58:50.220686" elapsed="28.112518"/>
+<status status="FAIL" start="2026-12-01T00:05:20.087685" elapsed="0.002550">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </kw>
-<kw name="Login And Wait For Catalog" owner="catalog_keywords">
-<kw name="Login With Credentials" owner="common_keywords">
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:18.333971" level="INFO">Typing text 'standard_user' into text field 'css:[data-test="username"]'.</msg>
-<arg>${INPUT_USERNAME}</arg>
-<arg>${username}</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.333764" elapsed="0.048183"/>
-</kw>
-<kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:18.382255" level="INFO">Typing password into text field 'css:[data-test="password"]'.</msg>
-<msg time="2026-11-30T19:59:18.401585" level="INFO">Temporally setting log level to: NONE</msg>
-<arg>${INPUT_PASSWORD}</arg>
-<arg>${password}</arg>
-<doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.382082" elapsed="0.039072"/>
-</kw>
-<kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:18.421431" level="INFO">Clicking button 'css:[data-test="login-button"]'.</msg>
-<arg>${BTN_LOGIN}</arg>
-<doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.421275" elapsed="0.034074"/>
-</kw>
-<arg>${username}</arg>
-<arg>${password}</arg>
-<status status="PASS" start="2026-11-30T19:59:18.333637" elapsed="0.121803"/>
-</kw>
-<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
-<arg>inventory.html</arg>
-<doc>Waits until the current URL contains ``expected``.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.455531" elapsed="0.018764"/>
+<kw name="Login As Standard User" owner="common_keywords">
+<status status="NOT RUN" start="2026-12-01T00:05:20.090235" elapsed="0.000000"/>
 </kw>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<arg>${INVENTORY_LIST}</arg>
+<arg>${CART_LINK}</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.474404" elapsed="0.008241"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.090235" elapsed="0.000000"/>
 </kw>
-<arg>${VALID_USER}</arg>
-<doc>Logs in with the given user and waits until the catalog is shown.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.333435" elapsed="0.149271"/>
+<status status="FAIL" start="2026-12-01T00:05:20.087150" elapsed="0.003085">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </kw>
-<kw name="Sort Catalog By" owner="catalog_keywords">
-<kw name="Select From List By Value" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:18.483281" level="INFO">Selecting options from selection list 'css:[data-test="product-sort-container"]' by value lohi.</msg>
-<arg>${SORT_DROPDOWN}</arg>
-<arg>${option_value}</arg>
-<doc>Selects options from selection list ``locator`` by ``values``.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.483140" elapsed="0.035890"/>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-01T00:05:20.091237" elapsed="0.000000"/>
 </kw>
-<kw name="List Selection Should Be" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:18.519292" level="INFO">Verifying list 'css:[data-test="product-sort-container"]' has option [ lohi ] selected.</msg>
-<msg time="2026-11-30T19:59:18.523312" level="INFO">Current page contains list 'css:[data-test="product-sort-container"]'.</msg>
-<arg>${SORT_DROPDOWN}</arg>
-<arg>${option_value}</arg>
-<doc>Verifies selection list ``locator`` has ``expected`` options selected.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.519139" elapsed="0.031441"/>
+<doc>Verify adding a single product updates the shopping cart badge counter to 1.</doc>
+<tag>cart</tag>
+<tag>positive</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-12-01T00:05:20.086147" elapsed="0.005090">Setup failed:
+Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</test>
+<test id="s1-s1-t2" name="TC-10 Positive: Add Multiple Products And Remove One From Cart" line="17">
+<kw name="Open Browser And Login As Standard User" owner="cart_checkout_keywords" type="SETUP">
+<kw name="Open Swag Labs Browser" owner="common_keywords">
+<if>
+<branch type="IF" condition="${HEADLESS}">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<arg>options=add_argument("--headless=new");add_argument("--window-size=1920,1080");add_argument("--no-sandbox")</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.094349" elapsed="0.000000"/>
 </kw>
-<arg>${SORT_PRICE_LOW_HIGH}</arg>
-<doc>Selects a sort option (az, za, lohi, hilo) from the dropdown.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.482931" elapsed="0.067712"/>
+<msg time="2026-12-01T00:05:20.094349" level="FAIL">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</msg>
+<status status="FAIL" start="2026-12-01T00:05:20.092840" elapsed="0.001509">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</branch>
+<branch type="ELSE">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.094349" elapsed="0.000000"/>
 </kw>
-<kw name="Get Product Prices" owner="catalog_keywords">
-<kw name="Get WebElements" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:18.554919" level="INFO">${elements} = [&lt;selenium.webdriver.remote.webelement.WebElement (session="cd005facc7bbefe363243f5480eefa5d", element="f.EECB2B935B94DE5D62859066E63260C5.d.22F799F4D2752194A681BF2D435F3962.e.31")&gt;, &lt;selenium.webdriv...</msg>
-<var>${elements}</var>
-<arg>${ITEM_PRICE}</arg>
-<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.551049" elapsed="0.003893"/>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.094349" elapsed="0.000000"/>
 </kw>
-<kw name="Create List" owner="BuiltIn">
-<msg time="2026-11-30T19:59:18.555191" level="INFO">${prices} = []</msg>
-<var>${prices}</var>
-<doc>Creates and returns a list containing the given items.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.555021" elapsed="0.000184"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.094349" elapsed="0.000000"/>
+</branch>
+<status status="FAIL" start="2026-12-01T00:05:20.092840" elapsed="0.001509">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</if>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.094349" elapsed="0.000000"/>
 </kw>
-<for flavor="IN">
-<iter>
-<kw name="Get Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:18.557913" level="INFO">${text} = $7.99</msg>
-<var>${text}</var>
-<arg>${element}</arg>
-<doc>Returns the text value of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.555397" elapsed="0.002535"/>
+<status status="FAIL" start="2026-12-01T00:05:20.092840" elapsed="0.001509">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </kw>
-<kw name="Convert Price To Number" owner="catalog_keywords">
-<kw name="Replace String" owner="String">
-<msg time="2026-11-30T19:59:18.558268" level="INFO">${clean} = 7.99</msg>
-<var>${clean}</var>
-<arg>${price_text}</arg>
-<arg>$</arg>
-<arg>${EMPTY}</arg>
-<doc>Replaces `search_for` in the given `string` with `replace_with`.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.558164" elapsed="0.000117"/>
+<kw name="Login As Standard User" owner="common_keywords">
+<status status="NOT RUN" start="2026-12-01T00:05:20.095353" elapsed="0.000000"/>
 </kw>
-<kw name="Convert To Number" owner="BuiltIn">
-<msg time="2026-11-30T19:59:18.558550" level="INFO">${number} = 7.99</msg>
-<var>${number}</var>
-<arg>${clean.strip()}</arg>
-<doc>Converts the given item to a floating point number.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.558347" elapsed="0.000217"/>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${CART_LINK}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.095353" elapsed="0.000000"/>
 </kw>
-<return>
-<value>${number}</value>
-<status status="PASS" start="2026-11-30T19:59:18.558595" elapsed="0.000033"/>
-</return>
-<msg time="2026-11-30T19:59:18.558683" level="INFO">${number} = 7.99</msg>
-<var>${number}</var>
-<arg>${text}</arg>
-<status status="PASS" start="2026-11-30T19:59:18.558026" elapsed="0.000667"/>
+<status status="FAIL" start="2026-12-01T00:05:20.092840" elapsed="0.002513">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </kw>
-<kw name="Append To List" owner="Collections">
-<arg>${prices}</arg>
-<arg>${number}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.558749" elapsed="0.000086"/>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-01T00:05:20.095353" elapsed="0.000000"/>
 </kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cd005facc7bbefe363243f5480eefa5d", element="f.EECB2B935B94DE5D62859066E63260C5.d.22F799F4D2752194A681BF2D435F3962.e.31")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:18.555338" elapsed="0.003517"/>
-</iter>
-<iter>
-<kw name="Get Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:18.561456" level="INFO">${text} = $9.99</msg>
-<var>${text}</var>
-<arg>${element}</arg>
-<doc>Returns the text value of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.558972" elapsed="0.002504"/>
+<doc>Verify adding two products and removing one from the cart updates the badge to 1.</doc>
+<tag>cart</tag>
+<tag>positive</tag>
+<tag>regression</tag>
+<status status="FAIL" start="2026-12-01T00:05:20.091237" elapsed="0.004116">Setup failed:
+Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</test>
+<test id="s1-s1-t3" name="TC-11 Negative: Checkout Form Required Field Validation" line="27">
+<kw name="Open Browser And Login As Standard User" owner="cart_checkout_keywords" type="SETUP">
+<kw name="Open Swag Labs Browser" owner="common_keywords">
+<if>
+<branch type="IF" condition="${HEADLESS}">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<arg>options=add_argument("--headless=new");add_argument("--window-size=1920,1080");add_argument("--no-sandbox")</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.098997" elapsed="0.000000"/>
 </kw>
-<kw name="Convert Price To Number" owner="catalog_keywords">
-<kw name="Replace String" owner="String">
-<msg time="2026-11-30T19:59:18.561775" level="INFO">${clean} = 9.99</msg>
-<var>${clean}</var>
-<arg>${price_text}</arg>
-<arg>$</arg>
-<arg>${EMPTY}</arg>
-<doc>Replaces `search_for` in the given `string` with `replace_with`.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.561685" elapsed="0.000102"/>
+<msg time="2026-12-01T00:05:20.098997" level="FAIL">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</msg>
+<status status="FAIL" start="2026-12-01T00:05:20.098493" elapsed="0.000504">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</branch>
+<branch type="ELSE">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.098997" elapsed="0.000000"/>
 </kw>
-<kw name="Convert To Number" owner="BuiltIn">
-<msg time="2026-11-30T19:59:18.562022" level="INFO">${number} = 9.99</msg>
-<var>${number}</var>
-<arg>${clean.strip()}</arg>
-<doc>Converts the given item to a floating point number.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.561848" elapsed="0.000187"/>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.098997" elapsed="0.000000"/>
 </kw>
-<return>
-<value>${number}</value>
-<status status="PASS" start="2026-11-30T19:59:18.562061" elapsed="0.000021"/>
-</return>
-<msg time="2026-11-30T19:59:18.562134" level="INFO">${number} = 9.99</msg>
-<var>${number}</var>
-<arg>${text}</arg>
-<status status="PASS" start="2026-11-30T19:59:18.561561" elapsed="0.000583"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.098997" elapsed="0.000000"/>
+</branch>
+<status status="FAIL" start="2026-12-01T00:05:20.098493" elapsed="0.000504">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</if>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.100002" elapsed="0.000000"/>
 </kw>
-<kw name="Append To List" owner="Collections">
-<arg>${prices}</arg>
-<arg>${number}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.562193" elapsed="0.000068"/>
+<status status="FAIL" start="2026-12-01T00:05:20.098493" elapsed="0.001509">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cd005facc7bbefe363243f5480eefa5d", element="f.EECB2B935B94DE5D62859066E63260C5.d.22F799F4D2752194A681BF2D435F3962.e.32")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:18.558929" elapsed="0.003350"/>
-</iter>
-<iter>
-<kw name="Get Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:18.564964" level="INFO">${text} = $15.99</msg>
-<var>${text}</var>
-<arg>${element}</arg>
-<doc>Returns the text value of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.562368" elapsed="0.002615"/>
+<kw name="Login As Standard User" owner="common_keywords">
+<status status="NOT RUN" start="2026-12-01T00:05:20.100002" elapsed="0.000552"/>
 </kw>
-<kw name="Convert Price To Number" owner="catalog_keywords">
-<kw name="Replace String" owner="String">
-<msg time="2026-11-30T19:59:18.565285" level="INFO">${clean} = 15.99</msg>
-<var>${clean}</var>
-<arg>${price_text}</arg>
-<arg>$</arg>
-<arg>${EMPTY}</arg>
-<doc>Replaces `search_for` in the given `string` with `replace_with`.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.565196" elapsed="0.000101"/>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${CART_LINK}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.100554" elapsed="0.000000"/>
 </kw>
-<kw name="Convert To Number" owner="BuiltIn">
-<msg time="2026-11-30T19:59:18.565519" level="INFO">${number} = 15.99</msg>
-<var>${number}</var>
-<arg>${clean.strip()}</arg>
-<doc>Converts the given item to a floating point number.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.565358" elapsed="0.000173"/>
+<status status="FAIL" start="2026-12-01T00:05:20.097487" elapsed="0.003067">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </kw>
-<return>
-<value>${number}</value>
-<status status="PASS" start="2026-11-30T19:59:18.565555" elapsed="0.000018"/>
-</return>
-<msg time="2026-11-30T19:59:18.565619" level="INFO">${number} = 15.99</msg>
-<var>${number}</var>
-<arg>${text}</arg>
-<status status="PASS" start="2026-11-30T19:59:18.565068" elapsed="0.000561"/>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-01T00:05:20.100554" elapsed="0.000000"/>
 </kw>
-<kw name="Append To List" owner="Collections">
-<arg>${prices}</arg>
-<arg>${number}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.565679" elapsed="0.000062"/>
+<doc>Verify submitting the checkout form without a First Name displays the required error banner.</doc>
+<tag>checkout</tag>
+<tag>negative</tag>
+<tag>regression</tag>
+<status status="FAIL" start="2026-12-01T00:05:20.095353" elapsed="0.005201">Setup failed:
+Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</test>
+<test id="s1-s1-t4" name="TC-12 Positive: End-To-End Checkout With Tax Calculation" line="37">
+<kw name="Open Browser And Login As Standard User" owner="cart_checkout_keywords" type="SETUP">
+<kw name="Open Swag Labs Browser" owner="common_keywords">
+<if>
+<branch type="IF" condition="${HEADLESS}">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<arg>options=add_argument("--headless=new");add_argument("--window-size=1920,1080");add_argument("--no-sandbox")</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.103597" elapsed="0.000000"/>
 </kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cd005facc7bbefe363243f5480eefa5d", element="f.EECB2B935B94DE5D62859066E63260C5.d.22F799F4D2752194A681BF2D435F3962.e.33")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:18.562330" elapsed="0.003430"/>
-</iter>
-<iter>
-<kw name="Get Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:18.569450" level="INFO">${text} = $15.99</msg>
-<var>${text}</var>
-<arg>${element}</arg>
-<doc>Returns the text value of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.565846" elapsed="0.003622"/>
+<msg time="2026-12-01T00:05:20.103597" level="FAIL">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</msg>
+<status status="FAIL" start="2026-12-01T00:05:20.103069" elapsed="0.000528">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</branch>
+<branch type="ELSE">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.103597" elapsed="0.000000"/>
 </kw>
-<kw name="Convert Price To Number" owner="catalog_keywords">
-<kw name="Replace String" owner="String">
-<msg time="2026-11-30T19:59:18.569760" level="INFO">${clean} = 15.99</msg>
-<var>${clean}</var>
-<arg>${price_text}</arg>
-<arg>$</arg>
-<arg>${EMPTY}</arg>
-<doc>Replaces `search_for` in the given `string` with `replace_with`.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.569673" elapsed="0.000098"/>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.103597" elapsed="0.000000"/>
 </kw>
-<kw name="Convert To Number" owner="BuiltIn">
-<msg time="2026-11-30T19:59:18.569994" level="INFO">${number} = 15.99</msg>
-<var>${number}</var>
-<arg>${clean.strip()}</arg>
-<doc>Converts the given item to a floating point number.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.569830" elapsed="0.000176"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.103597" elapsed="0.000000"/>
+</branch>
+<status status="FAIL" start="2026-12-01T00:05:20.103069" elapsed="0.000528">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</if>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.104602" elapsed="0.000000"/>
 </kw>
-<return>
-<value>${number}</value>
-<status status="PASS" start="2026-11-30T19:59:18.570031" elapsed="0.000017"/>
-</return>
-<msg time="2026-11-30T19:59:18.570095" level="INFO">${number} = 15.99</msg>
-<var>${number}</var>
-<arg>${text}</arg>
-<status status="PASS" start="2026-11-30T19:59:18.569552" elapsed="0.000552"/>
+<status status="FAIL" start="2026-12-01T00:05:20.102064" elapsed="0.003044">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </kw>
-<kw name="Append To List" owner="Collections">
-<arg>${prices}</arg>
-<arg>${number}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.570153" elapsed="0.000063"/>
+<kw name="Login As Standard User" owner="common_keywords">
+<status status="NOT RUN" start="2026-12-01T00:05:20.105108" elapsed="0.000000"/>
 </kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cd005facc7bbefe363243f5480eefa5d", element="f.EECB2B935B94DE5D62859066E63260C5.d.22F799F4D2752194A681BF2D435F3962.e.34")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:18.565806" elapsed="0.004428"/>
-</iter>
-<iter>
-<kw name="Get Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:18.573704" level="INFO">${text} = $29.99</msg>
-<var>${text}</var>
-<arg>${element}</arg>
-<doc>Returns the text value of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.570319" elapsed="0.003405"/>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${CART_LINK}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.105108" elapsed="0.000000"/>
 </kw>
-<kw name="Convert Price To Number" owner="catalog_keywords">
-<kw name="Replace String" owner="String">
-<msg time="2026-11-30T19:59:18.574016" level="INFO">${clean} = 29.99</msg>
-<var>${clean}</var>
-<arg>${price_text}</arg>
-<arg>$</arg>
-<arg>${EMPTY}</arg>
-<doc>Replaces `search_for` in the given `string` with `replace_with`.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.573929" elapsed="0.000099"/>
+<status status="FAIL" start="2026-12-01T00:05:20.102064" elapsed="0.003044">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </kw>
-<kw name="Convert To Number" owner="BuiltIn">
-<msg time="2026-11-30T19:59:18.574249" level="INFO">${number} = 29.99</msg>
-<var>${number}</var>
-<arg>${clean.strip()}</arg>
-<doc>Converts the given item to a floating point number.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.574088" elapsed="0.000174"/>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-01T00:05:20.105108" elapsed="0.000000"/>
 </kw>
-<return>
-<value>${number}</value>
-<status status="PASS" start="2026-11-30T19:59:18.574287" elapsed="0.000019"/>
-</return>
-<msg time="2026-11-30T19:59:18.574352" level="INFO">${number} = 29.99</msg>
-<var>${number}</var>
-<arg>${text}</arg>
-<status status="PASS" start="2026-11-30T19:59:18.573808" elapsed="0.000553"/>
+<doc>Verify full purchase flow, 8% tax calculation, total amount, and order confirmation.</doc>
+<tag>checkout</tag>
+<tag>positive</tag>
+<tag>regression</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-12-01T00:05:20.102064" elapsed="0.004048">Setup failed:
+Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</test>
+<doc>Automated test cases for shopping cart and checkout workflow (TC-09 to TC-12).</doc>
+<status status="FAIL" start="2026-12-01T00:05:18.271869" elapsed="1.834243"/>
+</suite>
+<suite id="s1-s2" name="Catalog" source="C:\Users\Mr. Racist\robot-framework\tests\catalog.robot">
+<test id="s1-s2-t1" name="TC-05 Positive: Sort Products By Price Low To High" line="9">
+<kw name="Open Swag Labs Browser" owner="common_keywords" type="SETUP">
+<if>
+<branch type="IF" condition="${HEADLESS}">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<arg>options=add_argument("--headless=new");add_argument("--window-size=1920,1080");add_argument("--no-sandbox")</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.167286" elapsed="0.000000"/>
 </kw>
-<kw name="Append To List" owner="Collections">
-<arg>${prices}</arg>
-<arg>${number}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.574409" elapsed="0.000062"/>
+<msg time="2026-12-01T00:05:20.167822" level="FAIL">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</msg>
+<status status="FAIL" start="2026-12-01T00:05:20.166282" elapsed="0.001540">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</branch>
+<branch type="ELSE">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.167822" elapsed="0.000000"/>
 </kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cd005facc7bbefe363243f5480eefa5d", element="f.EECB2B935B94DE5D62859066E63260C5.d.22F799F4D2752194A681BF2D435F3962.e.35")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:18.570283" elapsed="0.004206"/>
-</iter>
-<iter>
-<kw name="Get Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:18.577151" level="INFO">${text} = $49.99</msg>
-<var>${text}</var>
-<arg>${element}</arg>
-<doc>Returns the text value of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.574577" elapsed="0.002595"/>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.167822" elapsed="0.000000"/>
 </kw>
-<kw name="Convert Price To Number" owner="catalog_keywords">
-<kw name="Replace String" owner="String">
-<msg time="2026-11-30T19:59:18.577663" level="INFO">${clean} = 49.99</msg>
-<var>${clean}</var>
-<arg>${price_text}</arg>
-<arg>$</arg>
-<arg>${EMPTY}</arg>
-<doc>Replaces `search_for` in the given `string` with `replace_with`.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.577560" elapsed="0.000118"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.167822" elapsed="0.000000"/>
+</branch>
+<status status="FAIL" start="2026-12-01T00:05:20.166282" elapsed="0.001540">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</if>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.167822" elapsed="0.000000"/>
 </kw>
-<kw name="Convert To Number" owner="BuiltIn">
-<msg time="2026-11-30T19:59:18.577920" level="INFO">${number} = 49.99</msg>
-<var>${number}</var>
-<arg>${clean.strip()}</arg>
-<doc>Converts the given item to a floating point number.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.577748" elapsed="0.000186"/>
-</kw>
-<return>
-<value>${number}</value>
-<status status="PASS" start="2026-11-30T19:59:18.577960" elapsed="0.000019"/>
-</return>
-<msg time="2026-11-30T19:59:18.578028" level="INFO">${number} = 49.99</msg>
-<var>${number}</var>
-<arg>${text}</arg>
-<status status="PASS" start="2026-11-30T19:59:18.577397" elapsed="0.000642"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${prices}</arg>
-<arg>${number}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.578089" elapsed="0.000067"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cd005facc7bbefe363243f5480eefa5d", element="f.EECB2B935B94DE5D62859066E63260C5.d.22F799F4D2752194A681BF2D435F3962.e.36")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:18.574539" elapsed="0.003636"/>
-</iter>
-<var>${element}</var>
-<value>@{elements}</value>
-<status status="PASS" start="2026-11-30T19:59:18.555245" elapsed="0.022952"/>
-</for>
-<return>
-<value>${prices}</value>
-<status status="PASS" start="2026-11-30T19:59:18.578226" elapsed="0.000013"/>
-</return>
-<msg time="2026-11-30T19:59:18.578289" level="INFO">${prices} = [7.99, 9.99, 15.99, 15.99, 29.99, 49.99]</msg>
-<var>${prices}</var>
-<doc>Returns the displayed prices as numbers (e.g. "$29.99" -&gt; 29.99) in page order.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.550894" elapsed="0.027406"/>
-</kw>
-<kw name="Length Should Be" owner="BuiltIn">
-<msg time="2026-11-30T19:59:18.578676" level="INFO">Length is 6.</msg>
-<arg>${prices}</arg>
-<arg>${EXPECTED_PRODUCT_COUNT}</arg>
-<doc>Verifies that the length of the given item is correct.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.578444" elapsed="0.000256"/>
-</kw>
-<kw name="Prices Should Be In Ascending Order" owner="catalog_keywords">
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:18.579187" level="INFO">${expected} = [7.99, 9.99, 15.99, 15.99, 29.99, 49.99]</msg>
-<var>${expected}</var>
-<arg>sorted($prices)</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.578964" elapsed="0.000237"/>
-</kw>
-<kw name="Lists Should Be Equal" owner="Collections">
-<arg>${prices}</arg>
-<arg>${expected}</arg>
-<arg>msg=Prices are not in ascending order: ${prices}</arg>
-<doc>Fails if given lists are unequal.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.579274" elapsed="0.000177"/>
-</kw>
-<arg>${prices}</arg>
-<doc>Non-strict ascending check. The catalog contains two items priced $15.99,
-so equal neighbours must be allowed.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.578832" elapsed="0.000651"/>
-</kw>
-<kw name="Should Be Equal As Numbers" owner="BuiltIn">
-<msg time="2026-11-30T19:59:18.579704" level="INFO">Argument types are:
-&lt;class 'float'&gt;
-&lt;class 'str'&gt;</msg>
-<arg>${prices}[0]</arg>
-<arg>7.99</arg>
-<doc>Fails if objects are unequal after converting them to real numbers.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.579584" elapsed="0.000149"/>
-</kw>
-<kw name="Should Be Equal As Numbers" owner="BuiltIn">
-<msg time="2026-11-30T19:59:18.579929" level="INFO">Argument types are:
-&lt;class 'float'&gt;
-&lt;class 'str'&gt;</msg>
-<arg>${prices}[-1]</arg>
-<arg>49.99</arg>
-<doc>Fails if objects are unequal after converting them to real numbers.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.579828" elapsed="0.000127"/>
+<status status="FAIL" start="2026-12-01T00:05:20.165742" elapsed="0.003085">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </kw>
 <kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
 <doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2026-11-30T19:59:18.580076" elapsed="2.124733"/>
+<status status="PASS" start="2026-12-01T00:05:20.169330" elapsed="0.000000"/>
 </kw>
 <doc>Test Plan TS-03 / TC-03. Sorting by "Price (low to high)" lists the prices
 in ascending numeric order. Non-strict: two products cost $15.99.</doc>
@@ -440,1882 +285,422 @@ in ascending numeric order. Non-strict: two products cost $15.99.</doc>
 <tag>positive</tag>
 <tag>regression</tag>
 <tag>sorting</tag>
-<status status="PASS" start="2026-11-30T19:58:50.220136" elapsed="30.485039"/>
+<status status="FAIL" start="2026-12-01T00:05:20.164731" elapsed="0.004599">Setup failed:
+Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </test>
-<test id="s1-t2" name="TC-09 Positive: Sort Products By Name Z To A" line="22">
+<test id="s1-s2-t2" name="TC-06 Positive: Sort Products By Name Z To A" line="22">
 <kw name="Open Swag Labs Browser" owner="common_keywords" type="SETUP">
 <if>
 <branch type="IF" condition="${HEADLESS}">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:20.706599" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <arg>options=add_argument("--headless=new");add_argument("--window-size=1920,1080");add_argument("--no-sandbox")</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-11-30T19:59:20.706469" elapsed="1.064301"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.173061" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-11-30T19:59:20.706287" elapsed="1.064550"/>
+<msg time="2026-12-01T00:05:20.173061" level="FAIL">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</msg>
+<status status="FAIL" start="2026-12-01T00:05:20.171380" elapsed="0.001681">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </branch>
 <branch type="ELSE">
 <kw name="Open Browser" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:21.771032" elapsed="0.000016"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.173608" elapsed="0.000000"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:21.771093" elapsed="0.000009"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.173608" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-11-30T19:59:21.770867" elapsed="0.000249"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.173061" elapsed="0.000547"/>
 </branch>
-<status status="PASS" start="2026-11-30T19:59:20.706272" elapsed="1.064858"/>
+<status status="FAIL" start="2026-12-01T00:05:20.171380" elapsed="0.002228">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </if>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-11-30T19:59:21.771174" elapsed="0.000566"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.173608" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-11-30T19:59:20.706143" elapsed="1.065650"/>
-</kw>
-<kw name="Login And Wait For Catalog" owner="catalog_keywords">
-<kw name="Login With Credentials" owner="common_keywords">
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:21.773141" level="INFO">Typing text 'standard_user' into text field 'css:[data-test="username"]'.</msg>
-<arg>${INPUT_USERNAME}</arg>
-<arg>${username}</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:21.773021" elapsed="0.047679"/>
-</kw>
-<kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:21.820987" level="INFO">Typing password into text field 'css:[data-test="password"]'.</msg>
-<msg time="2026-11-30T19:59:21.832129" level="INFO">Temporally setting log level to: NONE</msg>
-<arg>${INPUT_PASSWORD}</arg>
-<arg>${password}</arg>
-<doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:21.820827" elapsed="0.027213"/>
-</kw>
-<kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:21.848258" level="INFO">Clicking button 'css:[data-test="login-button"]'.</msg>
-<arg>${BTN_LOGIN}</arg>
-<doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:21.848135" elapsed="0.028713"/>
-</kw>
-<arg>${username}</arg>
-<arg>${password}</arg>
-<status status="PASS" start="2026-11-30T19:59:21.772196" elapsed="0.104710"/>
-</kw>
-<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
-<arg>inventory.html</arg>
-<doc>Waits until the current URL contains ``expected``.</doc>
-<status status="PASS" start="2026-11-30T19:59:21.876980" elapsed="0.002279"/>
-</kw>
-<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<arg>${INVENTORY_LIST}</arg>
-<doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-11-30T19:59:21.879355" elapsed="0.070956"/>
-</kw>
-<arg>${VALID_USER}</arg>
-<doc>Logs in with the given user and waits until the catalog is shown.</doc>
-<status status="PASS" start="2026-11-30T19:59:21.772009" elapsed="0.178380"/>
-</kw>
-<kw name="Sort Catalog By" owner="catalog_keywords">
-<kw name="Select From List By Value" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:21.950945" level="INFO">Selecting options from selection list 'css:[data-test="product-sort-container"]' by value za.</msg>
-<arg>${SORT_DROPDOWN}</arg>
-<arg>${option_value}</arg>
-<doc>Selects options from selection list ``locator`` by ``values``.</doc>
-<status status="PASS" start="2026-11-30T19:59:21.950811" elapsed="0.036285"/>
-</kw>
-<kw name="List Selection Should Be" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:21.987370" level="INFO">Verifying list 'css:[data-test="product-sort-container"]' has option [ za ] selected.</msg>
-<msg time="2026-11-30T19:59:21.991871" level="INFO">Current page contains list 'css:[data-test="product-sort-container"]'.</msg>
-<arg>${SORT_DROPDOWN}</arg>
-<arg>${option_value}</arg>
-<doc>Verifies selection list ``locator`` has ``expected`` options selected.</doc>
-<status status="PASS" start="2026-11-30T19:59:21.987210" elapsed="0.031104"/>
-</kw>
-<arg>${SORT_NAME_Z_A}</arg>
-<doc>Selects a sort option (az, za, lohi, hilo) from the dropdown.</doc>
-<status status="PASS" start="2026-11-30T19:59:21.950623" elapsed="0.067748"/>
-</kw>
-<kw name="Get Product Names" owner="catalog_keywords">
-<kw name="Get WebElements" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:22.022270" level="INFO">${elements} = [&lt;selenium.webdriver.remote.webelement.WebElement (session="e1983d6e61f86c197c45dd0b889d53f7", element="f.7512C5525C4C4A5770E3ED0D75D21525.d.9A9CB4E424AD63CEEB7AA003E5EB1FBF.e.32")&gt;, &lt;selenium.webdriv...</msg>
-<var>${elements}</var>
-<arg>${ITEM_NAME}</arg>
-<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.018746" elapsed="0.003547"/>
-</kw>
-<kw name="Create List" owner="BuiltIn">
-<msg time="2026-11-30T19:59:22.022516" level="INFO">${names} = []</msg>
-<var>${names}</var>
-<doc>Creates and returns a list containing the given items.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.022366" elapsed="0.000164"/>
-</kw>
-<for flavor="IN">
-<iter>
-<kw name="Get Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:22.025391" level="INFO">${text} = Test.allTheThings() T-Shirt (Red)</msg>
-<var>${text}</var>
-<arg>${element}</arg>
-<doc>Returns the text value of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.022698" elapsed="0.002712"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${names}</arg>
-<arg>${text}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.025479" elapsed="0.000085"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="e1983d6e61f86c197c45dd0b889d53f7", element="f.7512C5525C4C4A5770E3ED0D75D21525.d.9A9CB4E424AD63CEEB7AA003E5EB1FBF.e.32")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:22.022650" elapsed="0.002936"/>
-</iter>
-<iter>
-<kw name="Get Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:22.028034" level="INFO">${text} = Sauce Labs Onesie</msg>
-<var>${text}</var>
-<arg>${element}</arg>
-<doc>Returns the text value of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.025679" elapsed="0.002374"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${names}</arg>
-<arg>${text}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.028207" elapsed="0.000084"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="e1983d6e61f86c197c45dd0b889d53f7", element="f.7512C5525C4C4A5770E3ED0D75D21525.d.9A9CB4E424AD63CEEB7AA003E5EB1FBF.e.33")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:22.025639" elapsed="0.002673"/>
-</iter>
-<iter>
-<kw name="Get Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:22.031746" level="INFO">${text} = Sauce Labs Fleece Jacket</msg>
-<var>${text}</var>
-<arg>${element}</arg>
-<doc>Returns the text value of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.028404" elapsed="0.003363"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${names}</arg>
-<arg>${text}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.031836" elapsed="0.000083"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="e1983d6e61f86c197c45dd0b889d53f7", element="f.7512C5525C4C4A5770E3ED0D75D21525.d.9A9CB4E424AD63CEEB7AA003E5EB1FBF.e.34")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:22.028363" elapsed="0.003578"/>
-</iter>
-<iter>
-<kw name="Get Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:22.035438" level="INFO">${text} = Sauce Labs Bolt T-Shirt</msg>
-<var>${text}</var>
-<arg>${element}</arg>
-<doc>Returns the text value of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.032033" elapsed="0.003424"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${names}</arg>
-<arg>${text}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.035526" elapsed="0.000081"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="e1983d6e61f86c197c45dd0b889d53f7", element="f.7512C5525C4C4A5770E3ED0D75D21525.d.9A9CB4E424AD63CEEB7AA003E5EB1FBF.e.35")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:22.031992" elapsed="0.003637"/>
-</iter>
-<iter>
-<kw name="Get Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:22.038658" level="INFO">${text} = Sauce Labs Bike Light</msg>
-<var>${text}</var>
-<arg>${element}</arg>
-<doc>Returns the text value of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.035720" elapsed="0.002958"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${names}</arg>
-<arg>${text}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.038745" elapsed="0.000079"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="e1983d6e61f86c197c45dd0b889d53f7", element="f.7512C5525C4C4A5770E3ED0D75D21525.d.9A9CB4E424AD63CEEB7AA003E5EB1FBF.e.36")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:22.035679" elapsed="0.003165"/>
-</iter>
-<iter>
-<kw name="Get Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:22.049444" level="INFO">${text} = Sauce Labs Backpack</msg>
-<var>${text}</var>
-<arg>${element}</arg>
-<doc>Returns the text value of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.038935" elapsed="0.010531"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${names}</arg>
-<arg>${text}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.049544" elapsed="0.000089"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="e1983d6e61f86c197c45dd0b889d53f7", element="f.7512C5525C4C4A5770E3ED0D75D21525.d.9A9CB4E424AD63CEEB7AA003E5EB1FBF.e.37")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:22.038894" elapsed="0.010761"/>
-</iter>
-<var>${element}</var>
-<value>@{elements}</value>
-<status status="PASS" start="2026-11-30T19:59:22.022568" elapsed="0.027111"/>
-</for>
-<return>
-<value>${names}</value>
-<status status="PASS" start="2026-11-30T19:59:22.049718" elapsed="0.000027"/>
-</return>
-<msg time="2026-11-30T19:59:22.049820" level="INFO">${names} = ['Test.allTheThings() T-Shirt (Red)', 'Sauce Labs Onesie', 'Sauce Labs Fleece Jacket', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Bike Light', 'Sauce Labs Backpack']</msg>
-<var>${names}</var>
-<doc>Returns the product names in the order shown on the page.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.018599" elapsed="0.031234"/>
-</kw>
-<kw name="Length Should Be" owner="BuiltIn">
-<msg time="2026-11-30T19:59:22.050183" level="INFO">Length is 6.</msg>
-<arg>${names}</arg>
-<arg>${EXPECTED_PRODUCT_COUNT}</arg>
-<doc>Verifies that the length of the given item is correct.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.049990" elapsed="0.000218"/>
-</kw>
-<kw name="Names Should Be In Descending Order" owner="catalog_keywords">
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:22.050786" level="INFO">${expected} = ['Test.allTheThings() T-Shirt (Red)', 'Sauce Labs Onesie', 'Sauce Labs Fleece Jacket', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Bike Light', 'Sauce Labs Backpack']</msg>
-<var>${expected}</var>
-<arg>sorted($names, reverse=True)</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.050536" elapsed="0.000266"/>
-</kw>
-<kw name="Lists Should Be Equal" owner="Collections">
-<arg>${names}</arg>
-<arg>${expected}</arg>
-<arg>msg=Names are not in Z-A order: ${names}</arg>
-<doc>Fails if given lists are unequal.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.050878" elapsed="0.000134"/>
-</kw>
-<arg>${names}</arg>
-<doc>Checks Z-A order. Uses Python's code-point ordering, which matches the
-application's JavaScript sort for the standard product names.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.050376" elapsed="0.000667"/>
-</kw>
-<kw name="Should Be Equal" owner="BuiltIn">
-<arg>${names}[0]</arg>
-<arg>Test.allTheThings() T-Shirt (Red)</arg>
-<doc>Fails if the given objects are unequal.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.051193" elapsed="0.000175"/>
-</kw>
-<kw name="Should Be Equal" owner="BuiltIn">
-<arg>${names}[-1]</arg>
-<arg>Sauce Labs Backpack</arg>
-<doc>Fails if the given objects are unequal.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.051495" elapsed="0.000132"/>
+<status status="FAIL" start="2026-12-01T00:05:20.170377" elapsed="0.003231">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </kw>
 <kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
 <doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2026-11-30T19:59:22.051790" elapsed="2.116524"/>
+<status status="PASS" start="2026-12-01T00:05:20.173608" elapsed="0.000000"/>
 </kw>
 <doc>Sorting by "Name (Z to A)" lists the product names in reverse alphabetical order.</doc>
 <tag>catalog</tag>
 <tag>positive</tag>
 <tag>regression</tag>
 <tag>sorting</tag>
-<status status="PASS" start="2026-11-30T19:59:20.705754" elapsed="3.462819"/>
+<status status="FAIL" start="2026-12-01T00:05:20.170377" elapsed="0.004237">Setup failed:
+Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </test>
-<test id="s1-t3" name="TC-10 Positive: Product Details Page Matches Catalog Title And Price" line="33">
+<test id="s1-s2-t3" name="TC-07 Positive: Product Details Page Matches Catalog Title And Price" line="33">
 <kw name="Open Swag Labs Browser" owner="common_keywords" type="SETUP">
 <if>
 <branch type="IF" condition="${HEADLESS}">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:24.169744" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <arg>options=add_argument("--headless=new");add_argument("--window-size=1920,1080");add_argument("--no-sandbox")</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-11-30T19:59:24.169625" elapsed="1.089967"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.176124" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-11-30T19:59:24.169444" elapsed="1.090244"/>
+<msg time="2026-12-01T00:05:20.176124" level="FAIL">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</msg>
+<status status="FAIL" start="2026-12-01T00:05:20.176124" elapsed="0.000000">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </branch>
 <branch type="ELSE">
 <kw name="Open Browser" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:25.259994" elapsed="0.000026"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.177683" elapsed="0.000000"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:25.260087" elapsed="0.000014"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.177683" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-11-30T19:59:25.259732" elapsed="0.000389"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.176124" elapsed="0.001559"/>
 </branch>
-<status status="PASS" start="2026-11-30T19:59:24.169430" elapsed="1.090710"/>
+<status status="FAIL" start="2026-12-01T00:05:20.176124" elapsed="0.001559">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </if>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.260201" elapsed="0.000673"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.177683" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-11-30T19:59:24.169309" elapsed="1.091616"/>
-</kw>
-<kw name="Login And Wait For Catalog" owner="catalog_keywords">
-<kw name="Login With Credentials" owner="common_keywords">
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:25.261625" level="INFO">Typing text 'standard_user' into text field 'css:[data-test="username"]'.</msg>
-<arg>${INPUT_USERNAME}</arg>
-<arg>${username}</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.261505" elapsed="0.046370"/>
-</kw>
-<kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:25.308190" level="INFO">Typing password into text field 'css:[data-test="password"]'.</msg>
-<msg time="2026-11-30T19:59:25.326563" level="INFO">Temporally setting log level to: NONE</msg>
-<arg>${INPUT_PASSWORD}</arg>
-<arg>${password}</arg>
-<doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.308006" elapsed="0.036288"/>
-</kw>
-<kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:25.344609" level="INFO">Clicking button 'css:[data-test="login-button"]'.</msg>
-<arg>${BTN_LOGIN}</arg>
-<doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.344450" elapsed="0.034571"/>
-</kw>
-<arg>${username}</arg>
-<arg>${password}</arg>
-<status status="PASS" start="2026-11-30T19:59:25.261381" elapsed="0.117748"/>
-</kw>
-<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
-<arg>inventory.html</arg>
-<doc>Waits until the current URL contains ``expected``.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.379271" elapsed="0.019029"/>
-</kw>
-<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<arg>${INVENTORY_LIST}</arg>
-<doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.398414" elapsed="0.008527"/>
-</kw>
-<arg>${VALID_USER}</arg>
-<doc>Logs in with the given user and waits until the catalog is shown.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.261161" elapsed="0.145837"/>
-</kw>
-<kw name="Get Catalog Product Locator" owner="catalog_keywords">
-<return>
-<value>xpath://div[@data-test="inventory-item"][.//div[@data-test="inventory-item-name"][normalize-space()="${product_name}"]]//*[@data-test="${data_test}"]</value>
-<status status="PASS" start="2026-11-30T19:59:25.407321" elapsed="0.000032"/>
-</return>
-<msg time="2026-11-30T19:59:25.407425" level="INFO">${name_locator} = xpath://div[@data-test="inventory-item"][.//div[@data-test="inventory-item-name"][normalize-space()="Sauce Labs Backpack"]]//*[@data-test="inventory-item-name"]</msg>
-<var>${name_locator}</var>
-<arg>${DETAIL_PRODUCT_NAME}</arg>
-<arg>inventory-item-name</arg>
-<doc>Builds an XPath to a field of the product card with the given name.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.407183" elapsed="0.000258"/>
-</kw>
-<kw name="Get Catalog Product Locator" owner="catalog_keywords">
-<return>
-<value>xpath://div[@data-test="inventory-item"][.//div[@data-test="inventory-item-name"][normalize-space()="${product_name}"]]//*[@data-test="${data_test}"]</value>
-<status status="PASS" start="2026-11-30T19:59:25.407652" elapsed="0.000015"/>
-</return>
-<msg time="2026-11-30T19:59:25.407719" level="INFO">${price_locator} = xpath://div[@data-test="inventory-item"][.//div[@data-test="inventory-item-name"][normalize-space()="Sauce Labs Backpack"]]//*[@data-test="inventory-item-price"]</msg>
-<var>${price_locator}</var>
-<arg>${DETAIL_PRODUCT_NAME}</arg>
-<arg>inventory-item-price</arg>
-<doc>Builds an XPath to a field of the product card with the given name.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.407560" elapsed="0.000171"/>
-</kw>
-<kw name="Get Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:25.416452" level="INFO">${catalog_name} = Sauce Labs Backpack</msg>
-<var>${catalog_name}</var>
-<arg>${name_locator}</arg>
-<doc>Returns the text value of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.407840" elapsed="0.008633"/>
-</kw>
-<kw name="Get Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:25.423406" level="INFO">${catalog_price} = $29.99</msg>
-<var>${catalog_price}</var>
-<arg>${price_locator}</arg>
-<doc>Returns the text value of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.416628" elapsed="0.006798"/>
-</kw>
-<kw name="Open Product Details From Catalog" owner="catalog_keywords">
-<kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:25.423875" level="INFO">Clicking element 'xpath://a[.//div[@data-test="inventory-item-name"][normalize-space()="Sauce Labs Backpack"]]'.</msg>
-<arg>xpath://a[.//div[@data-test="inventory-item-name"][normalize-space()="${product_name}"]]</arg>
-<doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.423754" elapsed="0.025388"/>
-</kw>
-<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
-<arg>inventory-item.html?id=</arg>
-<doc>Waits until the current URL contains ``expected``.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.449230" elapsed="0.001560"/>
-</kw>
-<arg>${DETAIL_PRODUCT_NAME}</arg>
-<doc>Clicks the product title link in the catalog.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.423595" elapsed="0.027242"/>
-</kw>
-<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<arg>${DETAILS_NAME}</arg>
-<doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.450979" elapsed="0.005897"/>
-</kw>
-<kw name="Element Text Should Be" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:25.457151" level="INFO">Verifying element 'css:[data-test="inventory-item-name"]' contains exact text 'Sauce Labs Backpack'.</msg>
-<arg>${DETAILS_NAME}</arg>
-<arg>${catalog_name}</arg>
-<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.457018" elapsed="0.007407"/>
-</kw>
-<kw name="Element Text Should Be" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:25.464786" level="INFO">Verifying element 'css:[data-test="inventory-item-price"]' contains exact text '$29.99'.</msg>
-<arg>${DETAILS_PRICE}</arg>
-<arg>${catalog_price}</arg>
-<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.464655" elapsed="0.006066"/>
-</kw>
-<kw name="Element Should Be Visible" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:25.539083" level="INFO">Element 'css:[data-test="back-to-products"]' is displayed.</msg>
-<arg>${BTN_BACK_TO_PRODUCTS}</arg>
-<doc>Verifies that the element identified by ``locator`` is visible.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.470865" elapsed="0.068298"/>
+<status status="FAIL" start="2026-12-01T00:05:20.176124" elapsed="0.001559">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </kw>
 <kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
 <doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2026-11-30T19:59:25.539461" elapsed="2.105224"/>
+<status status="PASS" start="2026-12-01T00:05:20.177683" elapsed="0.001638"/>
 </kw>
 <doc>Opening a single product shows the same name and price as the catalog card.</doc>
 <tag>catalog</tag>
 <tag>positive</tag>
 <tag>product-details</tag>
 <tag>regression</tag>
-<status status="PASS" start="2026-11-30T19:59:24.168947" elapsed="3.475932"/>
+<status status="FAIL" start="2026-12-01T00:05:20.175119" elapsed="0.004202">Setup failed:
+Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </test>
-<test id="s1-t4" name="TC-11 Negative: Broken Product Images Are Detected For problem_user" line="47">
+<test id="s1-s2-t4" name="TC-08 Negative: Broken Product Images Are Detected For problem_user" line="47">
 <kw name="Open Swag Labs Browser" owner="common_keywords" type="SETUP">
 <if>
 <branch type="IF" condition="${HEADLESS}">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:27.646340" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <arg>options=add_argument("--headless=new");add_argument("--window-size=1920,1080");add_argument("--no-sandbox")</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-11-30T19:59:27.646217" elapsed="1.128200"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.181106" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-11-30T19:59:27.646032" elapsed="1.128455"/>
+<msg time="2026-12-01T00:05:20.181106" level="FAIL">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</msg>
+<status status="FAIL" start="2026-12-01T00:05:20.181106" elapsed="0.000000">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </branch>
 <branch type="ELSE">
 <kw name="Open Browser" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:28.774677" elapsed="0.000016"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.182640" elapsed="0.000000"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:28.774739" elapsed="0.000009"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.182640" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-11-30T19:59:28.774515" elapsed="0.000247"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.181106" elapsed="0.001534"/>
 </branch>
-<status status="PASS" start="2026-11-30T19:59:27.646018" elapsed="1.128758"/>
+<status status="FAIL" start="2026-12-01T00:05:20.181106" elapsed="0.001534">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </if>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.774816" elapsed="0.000592"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.182640" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-11-30T19:59:27.645897" elapsed="1.129561"/>
-</kw>
-<kw name="Login And Wait For Catalog" owner="catalog_keywords">
-<kw name="Login With Credentials" owner="common_keywords">
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.776085" level="INFO">Typing text 'problem_user' into text field 'css:[data-test="username"]'.</msg>
-<arg>${INPUT_USERNAME}</arg>
-<arg>${username}</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.775969" elapsed="0.045214"/>
-</kw>
-<kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.821457" level="INFO">Typing password into text field 'css:[data-test="password"]'.</msg>
-<msg time="2026-11-30T19:59:28.832324" level="INFO">Temporally setting log level to: NONE</msg>
-<arg>${INPUT_PASSWORD}</arg>
-<arg>${password}</arg>
-<doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.821300" elapsed="0.035133"/>
-</kw>
-<kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.856675" level="INFO">Clicking button 'css:[data-test="login-button"]'.</msg>
-<arg>${BTN_LOGIN}</arg>
-<doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.856542" elapsed="0.031112"/>
-</kw>
-<arg>${username}</arg>
-<arg>${password}</arg>
-<status status="PASS" start="2026-11-30T19:59:28.775847" elapsed="0.111875"/>
-</kw>
-<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
-<arg>inventory.html</arg>
-<doc>Waits until the current URL contains ``expected``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.887809" elapsed="0.023844"/>
-</kw>
-<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<arg>${INVENTORY_LIST}</arg>
-<doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.911762" elapsed="0.007183"/>
-</kw>
-<arg>${PROBLEM_USER}</arg>
-<doc>Logs in with the given user and waits until the catalog is shown.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.775668" elapsed="0.143333"/>
-</kw>
-<kw name="Catalog Should Show Expected Number Of Products" owner="catalog_keywords">
-<kw name="Get Element Count" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.923023" level="INFO">${count} = 6</msg>
-<var>${count}</var>
-<arg>${INVENTORY_ITEM}</arg>
-<doc>Returns the number of elements matching ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.919353" elapsed="0.003692"/>
-</kw>
-<kw name="Should Be Equal As Integers" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.923306" level="INFO">Argument types are:
-&lt;class 'int'&gt;
-&lt;class 'str'&gt;</msg>
-<arg>${count}</arg>
-<arg>${EXPECTED_PRODUCT_COUNT}</arg>
-<doc>Fails if objects are unequal after converting them to integers.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.923139" elapsed="0.000199"/>
-</kw>
-<status status="PASS" start="2026-11-30T19:59:28.919203" elapsed="0.004166"/>
-</kw>
-<kw name="Get Broken Product Images" owner="catalog_keywords">
-<kw name="Get WebElements" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.930418" level="INFO">${images} = [&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.26")&gt;, &lt;selenium.webdriv...</msg>
-<var>${images}</var>
-<arg>${ITEM_IMAGE}</arg>
-<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.926955" elapsed="0.003485"/>
-</kw>
-<kw name="Create List" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.930639" level="INFO">${broken} = []</msg>
-<var>${broken}</var>
-<doc>Creates and returns a list containing the given items.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.930509" elapsed="0.000143"/>
-</kw>
-<for flavor="IN">
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.933639" level="INFO">${alt} = Sauce Labs Backpack</msg>
-<var>${alt}</var>
-<arg>${image}</arg>
-<arg>alt</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.930830" elapsed="0.002829"/>
-</kw>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.936516" level="INFO">${src} = https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<var>${src}</var>
-<arg>${image}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.933730" elapsed="0.002806"/>
-</kw>
-<kw name="Execute Javascript" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.936706" level="INFO">Executing JavaScript:
-return arguments[0].naturalWidth;
-By using argument:
-'&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.26")&gt;'</msg>
-<msg time="2026-11-30T19:59:28.939990" level="INFO">${width} = 0</msg>
-<var>${width}</var>
-<arg>return arguments[0].naturalWidth;</arg>
-<arg>ARGUMENTS</arg>
-<arg>${image}</arg>
-<doc>Executes the given JavaScript code with possible arguments.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.936618" elapsed="0.003392"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.940326" level="INFO">${is_placeholder} = True</msg>
-<var>${is_placeholder}</var>
-<arg>$PLACEHOLDER_IMAGE_MARK in ($src or '')</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.940088" elapsed="0.000253"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.940579" level="INFO">${not_loaded} = True</msg>
-<var>${not_loaded}</var>
-<arg>int($width or 0) == 0</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.940406" elapsed="0.000186"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.940780" level="INFO">${no_src} = False</msg>
-<var>${no_src}</var>
-<arg>not $src</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.940652" elapsed="0.000139"/>
-</kw>
-<if>
-<branch type="IF" condition="${is_placeholder} or ${not_loaded} or ${no_src}">
-<kw name="Append To List" owner="Collections">
-<arg>${broken}</arg>
-<arg>${alt} -&gt; ${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.940921" elapsed="0.000076"/>
-</kw>
-<status status="PASS" start="2026-11-30T19:59:28.940832" elapsed="0.000185"/>
-</branch>
-<status status="PASS" start="2026-11-30T19:59:28.940821" elapsed="0.000214"/>
-</if>
-<var name="${image}">&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.26")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:28.930780" elapsed="0.010265"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.944425" level="INFO">${alt} = Sauce Labs Bike Light</msg>
-<var>${alt}</var>
-<arg>${image}</arg>
-<arg>alt</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.941157" elapsed="0.003288"/>
-</kw>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.947147" level="INFO">${src} = https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<var>${src}</var>
-<arg>${image}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.944516" elapsed="0.002651"/>
-</kw>
-<kw name="Execute Javascript" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.947331" level="INFO">Executing JavaScript:
-return arguments[0].naturalWidth;
-By using argument:
-'&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.27")&gt;'</msg>
-<msg time="2026-11-30T19:59:28.949208" level="INFO">${width} = 0</msg>
-<var>${width}</var>
-<arg>return arguments[0].naturalWidth;</arg>
-<arg>ARGUMENTS</arg>
-<arg>${image}</arg>
-<doc>Executes the given JavaScript code with possible arguments.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.947249" elapsed="0.001978"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.949509" level="INFO">${is_placeholder} = True</msg>
-<var>${is_placeholder}</var>
-<arg>$PLACEHOLDER_IMAGE_MARK in ($src or '')</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.949306" elapsed="0.000218"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.949744" level="INFO">${not_loaded} = True</msg>
-<var>${not_loaded}</var>
-<arg>int($width or 0) == 0</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.949590" elapsed="0.000167"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.949936" level="INFO">${no_src} = False</msg>
-<var>${no_src}</var>
-<arg>not $src</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.949816" elapsed="0.000131"/>
-</kw>
-<if>
-<branch type="IF" condition="${is_placeholder} or ${not_loaded} or ${no_src}">
-<kw name="Append To List" owner="Collections">
-<arg>${broken}</arg>
-<arg>${alt} -&gt; ${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.950068" elapsed="0.000074"/>
-</kw>
-<status status="PASS" start="2026-11-30T19:59:28.949983" elapsed="0.000180"/>
-</branch>
-<status status="PASS" start="2026-11-30T19:59:28.949974" elapsed="0.000205"/>
-</if>
-<var name="${image}">&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.27")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:28.941116" elapsed="0.009071"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.952459" level="INFO">${alt} = Sauce Labs Bolt T-Shirt</msg>
-<var>${alt}</var>
-<arg>${image}</arg>
-<arg>alt</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.950298" elapsed="0.002191"/>
-</kw>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.954816" level="INFO">${src} = https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<var>${src}</var>
-<arg>${image}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.952558" elapsed="0.002277"/>
-</kw>
-<kw name="Execute Javascript" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.954991" level="INFO">Executing JavaScript:
-return arguments[0].naturalWidth;
-By using argument:
-'&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.28")&gt;'</msg>
-<msg time="2026-11-30T19:59:28.956820" level="INFO">${width} = 0</msg>
-<var>${width}</var>
-<arg>return arguments[0].naturalWidth;</arg>
-<arg>ARGUMENTS</arg>
-<arg>${image}</arg>
-<doc>Executes the given JavaScript code with possible arguments.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.954915" elapsed="0.001925"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.957128" level="INFO">${is_placeholder} = True</msg>
-<var>${is_placeholder}</var>
-<arg>$PLACEHOLDER_IMAGE_MARK in ($src or '')</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.956928" elapsed="0.000214"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.957363" level="INFO">${not_loaded} = True</msg>
-<var>${not_loaded}</var>
-<arg>int($width or 0) == 0</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.957209" elapsed="0.000166"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.957557" level="INFO">${no_src} = False</msg>
-<var>${no_src}</var>
-<arg>not $src</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.957435" elapsed="0.000134"/>
-</kw>
-<if>
-<branch type="IF" condition="${is_placeholder} or ${not_loaded} or ${no_src}">
-<kw name="Append To List" owner="Collections">
-<arg>${broken}</arg>
-<arg>${alt} -&gt; ${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.957733" elapsed="0.000125"/>
-</kw>
-<status status="PASS" start="2026-11-30T19:59:28.957605" elapsed="0.000282"/>
-</branch>
-<status status="PASS" start="2026-11-30T19:59:28.957596" elapsed="0.000312"/>
-</if>
-<var name="${image}">&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.28")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:28.950257" elapsed="0.007661"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.960221" level="INFO">${alt} = Sauce Labs Fleece Jacket</msg>
-<var>${alt}</var>
-<arg>${image}</arg>
-<arg>alt</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.958052" elapsed="0.002189"/>
-</kw>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.962542" level="INFO">${src} = https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<var>${src}</var>
-<arg>${image}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.960392" elapsed="0.002169"/>
-</kw>
-<kw name="Execute Javascript" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.962718" level="INFO">Executing JavaScript:
-return arguments[0].naturalWidth;
-By using argument:
-'&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.29")&gt;'</msg>
-<msg time="2026-11-30T19:59:28.964471" level="INFO">${width} = 0</msg>
-<var>${width}</var>
-<arg>return arguments[0].naturalWidth;</arg>
-<arg>ARGUMENTS</arg>
-<arg>${image}</arg>
-<doc>Executes the given JavaScript code with possible arguments.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.962642" elapsed="0.001846"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.964757" level="INFO">${is_placeholder} = True</msg>
-<var>${is_placeholder}</var>
-<arg>$PLACEHOLDER_IMAGE_MARK in ($src or '')</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.964564" elapsed="0.000206"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.964983" level="INFO">${not_loaded} = True</msg>
-<var>${not_loaded}</var>
-<arg>int($width or 0) == 0</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.964834" elapsed="0.000161"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.965261" level="INFO">${no_src} = False</msg>
-<var>${no_src}</var>
-<arg>not $src</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.965078" elapsed="0.000197"/>
-</kw>
-<if>
-<branch type="IF" condition="${is_placeholder} or ${not_loaded} or ${no_src}">
-<kw name="Append To List" owner="Collections">
-<arg>${broken}</arg>
-<arg>${alt} -&gt; ${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.965407" elapsed="0.000076"/>
-</kw>
-<status status="PASS" start="2026-11-30T19:59:28.965317" elapsed="0.000187"/>
-</branch>
-<status status="PASS" start="2026-11-30T19:59:28.965307" elapsed="0.000213"/>
-</if>
-<var name="${image}">&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.29")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:28.958002" elapsed="0.007527"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.967838" level="INFO">${alt} = Sauce Labs Onesie</msg>
-<var>${alt}</var>
-<arg>${image}</arg>
-<arg>alt</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.965641" elapsed="0.002217"/>
-</kw>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.970232" level="INFO">${src} = https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<var>${src}</var>
-<arg>${image}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.967929" elapsed="0.002323"/>
-</kw>
-<kw name="Execute Javascript" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.970412" level="INFO">Executing JavaScript:
-return arguments[0].naturalWidth;
-By using argument:
-'&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.30")&gt;'</msg>
-<msg time="2026-11-30T19:59:28.972580" level="INFO">${width} = 0</msg>
-<var>${width}</var>
-<arg>return arguments[0].naturalWidth;</arg>
-<arg>ARGUMENTS</arg>
-<arg>${image}</arg>
-<doc>Executes the given JavaScript code with possible arguments.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.970334" elapsed="0.002265"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.972875" level="INFO">${is_placeholder} = True</msg>
-<var>${is_placeholder}</var>
-<arg>$PLACEHOLDER_IMAGE_MARK in ($src or '')</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.972679" elapsed="0.000210"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.973120" level="INFO">${not_loaded} = True</msg>
-<var>${not_loaded}</var>
-<arg>int($width or 0) == 0</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.972963" elapsed="0.000170"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.973319" level="INFO">${no_src} = False</msg>
-<var>${no_src}</var>
-<arg>not $src</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.973193" elapsed="0.000137"/>
-</kw>
-<if>
-<branch type="IF" condition="${is_placeholder} or ${not_loaded} or ${no_src}">
-<kw name="Append To List" owner="Collections">
-<arg>${broken}</arg>
-<arg>${alt} -&gt; ${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.973541" elapsed="0.000093"/>
-</kw>
-<status status="PASS" start="2026-11-30T19:59:28.973420" elapsed="0.000238"/>
-</branch>
-<status status="PASS" start="2026-11-30T19:59:28.973407" elapsed="0.000269"/>
-</if>
-<var name="${image}">&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.30")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:28.965598" elapsed="0.008086"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.975918" level="INFO">${alt} = Test.allTheThings() T-Shirt (Red)</msg>
-<var>${alt}</var>
-<arg>${image}</arg>
-<arg>alt</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.973802" elapsed="0.002134"/>
-</kw>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.978142" level="INFO">${src} = https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<var>${src}</var>
-<arg>${image}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.976002" elapsed="0.002158"/>
-</kw>
-<kw name="Execute Javascript" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.978313" level="INFO">Executing JavaScript:
-return arguments[0].naturalWidth;
-By using argument:
-'&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.31")&gt;'</msg>
-<msg time="2026-11-30T19:59:28.980328" level="INFO">${width} = 0</msg>
-<var>${width}</var>
-<arg>return arguments[0].naturalWidth;</arg>
-<arg>ARGUMENTS</arg>
-<arg>${image}</arg>
-<doc>Executes the given JavaScript code with possible arguments.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.978239" elapsed="0.002108"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.980621" level="INFO">${is_placeholder} = True</msg>
-<var>${is_placeholder}</var>
-<arg>$PLACEHOLDER_IMAGE_MARK in ($src or '')</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.980426" elapsed="0.000209"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.980854" level="INFO">${not_loaded} = True</msg>
-<var>${not_loaded}</var>
-<arg>int($width or 0) == 0</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.980701" elapsed="0.000166"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.981044" level="INFO">${no_src} = False</msg>
-<var>${no_src}</var>
-<arg>not $src</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.980925" elapsed="0.000130"/>
-</kw>
-<if>
-<branch type="IF" condition="${is_placeholder} or ${not_loaded} or ${no_src}">
-<kw name="Append To List" owner="Collections">
-<arg>${broken}</arg>
-<arg>${alt} -&gt; ${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.981175" elapsed="0.000072"/>
-</kw>
-<status status="PASS" start="2026-11-30T19:59:28.981090" elapsed="0.000178"/>
-</branch>
-<status status="PASS" start="2026-11-30T19:59:28.981082" elapsed="0.000202"/>
-</if>
-<var name="${image}">&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.31")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:28.973757" elapsed="0.007535"/>
-</iter>
-<var>${image}</var>
-<value>@{images}</value>
-<status status="PASS" start="2026-11-30T19:59:28.930684" elapsed="0.050628"/>
-</for>
-<return>
-<value>${broken}</value>
-<status status="PASS" start="2026-11-30T19:59:28.981341" elapsed="0.000022"/>
-</return>
-<msg time="2026-11-30T19:59:28.981418" level="INFO">${broken} = ['Sauce Labs Backpack -&gt; https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg', 'Sauce Labs Bike Light -&gt; https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg', 'Sauce Labs Bolt T-Shirt -&gt; https://www...</msg>
-<var>${broken}</var>
-<doc>Returns the products whose image is defective. An image counts as broken when
-it is the placeholder image, fails to load (naturalWidth = 0) or has no src.
-Returns a list of "&lt;product name&gt; -&gt; &lt;src&gt;" strings.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.926818" elapsed="0.054612"/>
-</kw>
-<kw name="Log Many" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.981718" level="INFO">Sauce Labs Backpack -&gt; https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<msg time="2026-11-30T19:59:28.981734" level="INFO">Sauce Labs Bike Light -&gt; https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<msg time="2026-11-30T19:59:28.981744" level="INFO">Sauce Labs Bolt T-Shirt -&gt; https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<msg time="2026-11-30T19:59:28.981752" level="INFO">Sauce Labs Fleece Jacket -&gt; https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<msg time="2026-11-30T19:59:28.981759" level="INFO">Sauce Labs Onesie -&gt; https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<msg time="2026-11-30T19:59:28.981766" level="INFO">Test.allTheThings() T-Shirt (Red) -&gt; https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<arg>@{broken}</arg>
-<doc>Logs the given messages as separate entries using the INFO level.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.981586" elapsed="0.000196"/>
-</kw>
-<kw name="Should Not Be Empty" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.982108" level="INFO">Length is 6.</msg>
-<arg>${broken}</arg>
-<arg>msg=No broken product images detected for problem_user</arg>
-<doc>Verifies that the given item is not empty.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.981945" elapsed="0.000185"/>
-</kw>
-<kw name="Length Should Be" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.982410" level="INFO">Length is 6.</msg>
-<arg>${broken}</arg>
-<arg>${EXPECTED_PRODUCT_COUNT}</arg>
-<doc>Verifies that the length of the given item is correct.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.982261" elapsed="0.000171"/>
-</kw>
-<kw name="Get Product Image Sources" owner="catalog_keywords">
-<kw name="Get WebElements" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.985306" level="INFO">${elements} = [&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.26")&gt;, &lt;selenium.webdriv...</msg>
-<var>${elements}</var>
-<arg>${ITEM_IMAGE}</arg>
-<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.982679" elapsed="0.002647"/>
-</kw>
-<kw name="Create List" owner="BuiltIn">
-<msg time="2026-11-30T19:59:28.985518" level="INFO">${sources} = []</msg>
-<var>${sources}</var>
-<doc>Creates and returns a list containing the given items.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.985398" elapsed="0.000134"/>
-</kw>
-<for flavor="IN">
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.987938" level="INFO">${src} = https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<var>${src}</var>
-<arg>${element}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.985668" elapsed="0.002290"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${sources}</arg>
-<arg>${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.988024" elapsed="0.000079"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.26")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:28.985624" elapsed="0.002500"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.990202" level="INFO">${src} = https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<var>${src}</var>
-<arg>${element}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.988216" elapsed="0.002005"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${sources}</arg>
-<arg>${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.990289" elapsed="0.000077"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.27")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:28.988173" elapsed="0.002218"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.992557" level="INFO">${src} = https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<var>${src}</var>
-<arg>${element}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.990484" elapsed="0.002092"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${sources}</arg>
-<arg>${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.992644" elapsed="0.000078"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.28")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:28.990441" elapsed="0.002301"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.995051" level="INFO">${src} = https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<var>${src}</var>
-<arg>${element}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.992834" elapsed="0.002240"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${sources}</arg>
-<arg>${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.995152" elapsed="0.000087"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.29")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:28.992792" elapsed="0.002468"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:28.998474" level="INFO">${src} = https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<var>${src}</var>
-<arg>${element}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.995354" elapsed="0.003140"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${sources}</arg>
-<arg>${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.998563" elapsed="0.000081"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.30")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:28.995311" elapsed="0.003354"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:29.001789" level="INFO">${src} = https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg</msg>
-<var>${src}</var>
-<arg>${element}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.998760" elapsed="0.003050"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${sources}</arg>
-<arg>${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:29.001881" elapsed="0.000083"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="f85690aeaf7d2ca2c27963875e668361", element="f.B1E52444FFDFA94DD787F7739D7B84BC.d.DF7B27ED065DDAD19B8DBEF44E077FB3.e.31")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:28.998716" elapsed="0.003269"/>
-</iter>
-<var>${element}</var>
-<value>@{elements}</value>
-<status status="PASS" start="2026-11-30T19:59:28.985560" elapsed="0.016448"/>
-</for>
-<return>
-<value>${sources}</value>
-<status status="PASS" start="2026-11-30T19:59:29.002037" elapsed="0.000020"/>
-</return>
-<msg time="2026-11-30T19:59:29.002110" level="INFO">${sources} = ['https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg', 'https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg', 'https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg', 'https://www.saucedemo.com/asse...</msg>
-<var>${sources}</var>
-<doc>Returns the src attribute of every product image in the catalog.</doc>
-<status status="PASS" start="2026-11-30T19:59:28.982573" elapsed="0.019549"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:29.002473" level="INFO">${unique} = 1</msg>
-<var>${unique}</var>
-<arg>len(set($sources))</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:29.002262" elapsed="0.000226"/>
-</kw>
-<kw name="Should Be Equal As Integers" owner="BuiltIn">
-<msg time="2026-11-30T19:59:29.002837" level="INFO">Argument types are:
-&lt;class 'int'&gt;
-&lt;class 'str'&gt;</msg>
-<arg>${unique}</arg>
-<arg>1</arg>
-<arg>msg=Expected all problem_user products to share one placeholder image</arg>
-<doc>Fails if objects are unequal after converting them to integers.</doc>
-<status status="PASS" start="2026-11-30T19:59:29.002674" elapsed="0.000195"/>
+<status status="FAIL" start="2026-12-01T00:05:20.181106" elapsed="0.001534">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </kw>
 <kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
 <doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2026-11-30T19:59:29.003146" elapsed="2.113355"/>
+<status status="PASS" start="2026-12-01T00:05:20.183647" elapsed="0.000000"/>
 </kw>
 <doc>Special case. problem_user is a deliberately glitchy persona: every product
 shows the same placeholder image instead of its own picture. The test
 PASSES when this defect is detected (all products are flagged), and acts as a
-regression guard for the detection logic. Control case: TC-11a.</doc>
+regression guard for the detection logic. Control case: TC-08a.</doc>
 <tag>images</tag>
 <tag>known-issue</tag>
 <tag>negative</tag>
 <tag>problem-user</tag>
-<status status="PASS" start="2026-11-30T19:59:27.645448" elapsed="3.471262"/>
+<status status="FAIL" start="2026-12-01T00:05:20.179321" elapsed="0.004326">Setup failed:
+Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </test>
-<test id="s1-t5" name="TC-11a Control: standard_user Has No Broken Product Images" line="64">
+<test id="s1-s2-t5" name="TC-08a Control: standard_user Has No Broken Product Images" line="64">
 <kw name="Open Swag Labs Browser" owner="common_keywords" type="SETUP">
 <if>
 <branch type="IF" condition="${HEADLESS}">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:31.117931" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <arg>options=add_argument("--headless=new");add_argument("--window-size=1920,1080");add_argument("--no-sandbox")</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-11-30T19:59:31.117808" elapsed="1.102117"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.186196" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-11-30T19:59:31.117629" elapsed="1.102368"/>
+<msg time="2026-12-01T00:05:20.186196" level="FAIL">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</msg>
+<status status="FAIL" start="2026-12-01T00:05:20.185189" elapsed="0.001007">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </branch>
 <branch type="ELSE">
 <kw name="Open Browser" owner="SeleniumLibrary">
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:32.220203" elapsed="0.000016"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.186196" elapsed="0.000000"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:32.220265" elapsed="0.000010"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.186196" elapsed="0.000000"/>
 </kw>
-<status status="NOT RUN" start="2026-11-30T19:59:32.220027" elapsed="0.000262"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.186196" elapsed="0.000000"/>
 </branch>
-<status status="PASS" start="2026-11-30T19:59:31.117615" elapsed="1.102688"/>
+<status status="FAIL" start="2026-12-01T00:05:20.185189" elapsed="0.001007">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </if>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.220345" elapsed="0.000563"/>
+<status status="NOT RUN" start="2026-12-01T00:05:20.187203" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-11-30T19:59:31.117493" elapsed="1.103467"/>
-</kw>
-<kw name="Login And Wait For Catalog" owner="catalog_keywords">
-<kw name="Login With Credentials" owner="common_keywords">
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.221596" level="INFO">Typing text 'standard_user' into text field 'css:[data-test="username"]'.</msg>
-<arg>${INPUT_USERNAME}</arg>
-<arg>${username}</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.221480" elapsed="0.052471"/>
-</kw>
-<kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.274292" level="INFO">Typing password into text field 'css:[data-test="password"]'.</msg>
-<msg time="2026-11-30T19:59:32.284881" level="INFO">Temporally setting log level to: NONE</msg>
-<arg>${INPUT_PASSWORD}</arg>
-<arg>${password}</arg>
-<doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.274106" elapsed="0.027019"/>
-</kw>
-<kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.301342" level="INFO">Clicking button 'css:[data-test="login-button"]'.</msg>
-<arg>${BTN_LOGIN}</arg>
-<doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.301221" elapsed="0.040289"/>
-</kw>
-<arg>${username}</arg>
-<arg>${password}</arg>
-<status status="PASS" start="2026-11-30T19:59:32.221359" elapsed="0.120270"/>
-</kw>
-<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
-<arg>inventory.html</arg>
-<doc>Waits until the current URL contains ``expected``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.341780" elapsed="0.017699"/>
-</kw>
-<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<arg>${INVENTORY_LIST}</arg>
-<doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.359596" elapsed="0.008278"/>
-</kw>
-<arg>${VALID_USER}</arg>
-<doc>Logs in with the given user and waits until the catalog is shown.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.221176" elapsed="0.146761"/>
-</kw>
-<kw name="Catalog Should Show Expected Number Of Products" owner="catalog_keywords">
-<kw name="Get Element Count" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.371856" level="INFO">${count} = 6</msg>
-<var>${count}</var>
-<arg>${INVENTORY_ITEM}</arg>
-<doc>Returns the number of elements matching ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.368278" elapsed="0.003601"/>
-</kw>
-<kw name="Should Be Equal As Integers" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.372120" level="INFO">Argument types are:
-&lt;class 'int'&gt;
-&lt;class 'str'&gt;</msg>
-<arg>${count}</arg>
-<arg>${EXPECTED_PRODUCT_COUNT}</arg>
-<doc>Fails if objects are unequal after converting them to integers.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.371957" elapsed="0.000190"/>
-</kw>
-<status status="PASS" start="2026-11-30T19:59:32.368126" elapsed="0.004053"/>
-</kw>
-<kw name="Get Broken Product Images" owner="catalog_keywords">
-<kw name="Get WebElements" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.376787" level="INFO">${images} = [&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.23")&gt;, &lt;selenium.webdriv...</msg>
-<var>${images}</var>
-<arg>${ITEM_IMAGE}</arg>
-<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.372468" elapsed="0.004341"/>
-</kw>
-<kw name="Create List" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.377011" level="INFO">${broken} = []</msg>
-<var>${broken}</var>
-<doc>Creates and returns a list containing the given items.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.376878" elapsed="0.000146"/>
-</kw>
-<for flavor="IN">
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.381270" level="INFO">${alt} = Sauce Labs Backpack</msg>
-<var>${alt}</var>
-<arg>${image}</arg>
-<arg>alt</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.377208" elapsed="0.004083"/>
-</kw>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.384201" level="INFO">${src} = https://www.saucedemo.com/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg</msg>
-<var>${src}</var>
-<arg>${image}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.381363" elapsed="0.002859"/>
-</kw>
-<kw name="Execute Javascript" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.384395" level="INFO">Executing JavaScript:
-return arguments[0].naturalWidth;
-By using argument:
-'&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.23")&gt;'</msg>
-<msg time="2026-11-30T19:59:32.386820" level="INFO">${width} = 640</msg>
-<var>${width}</var>
-<arg>return arguments[0].naturalWidth;</arg>
-<arg>ARGUMENTS</arg>
-<arg>${image}</arg>
-<doc>Executes the given JavaScript code with possible arguments.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.384307" elapsed="0.002532"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.387148" level="INFO">${is_placeholder} = False</msg>
-<var>${is_placeholder}</var>
-<arg>$PLACEHOLDER_IMAGE_MARK in ($src or '')</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.386918" elapsed="0.000246"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.387390" level="INFO">${not_loaded} = False</msg>
-<var>${not_loaded}</var>
-<arg>int($width or 0) == 0</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.387230" elapsed="0.000172"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.387590" level="INFO">${no_src} = False</msg>
-<var>${no_src}</var>
-<arg>not $src</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.387463" elapsed="0.000139"/>
-</kw>
-<if>
-<branch type="IF" condition="${is_placeholder} or ${not_loaded} or ${no_src}">
-<kw name="Append To List" owner="Collections">
-<arg>${broken}</arg>
-<arg>${alt} -&gt; ${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:32.387754" elapsed="0.000012"/>
-</kw>
-<status status="NOT RUN" start="2026-11-30T19:59:32.387645" elapsed="0.000140"/>
-</branch>
-<status status="PASS" start="2026-11-30T19:59:32.387633" elapsed="0.000169"/>
-</if>
-<var name="${image}">&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.23")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:32.377156" elapsed="0.010657"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.390595" level="INFO">${alt} = Sauce Labs Bike Light</msg>
-<var>${alt}</var>
-<arg>${image}</arg>
-<arg>alt</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.387928" elapsed="0.002687"/>
-</kw>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.393162" level="INFO">${src} = https://www.saucedemo.com/assets/bike-light-1200x1500-DxcZRFOA.jpg</msg>
-<var>${src}</var>
-<arg>${image}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.390687" elapsed="0.002494"/>
-</kw>
-<kw name="Execute Javascript" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.393338" level="INFO">Executing JavaScript:
-return arguments[0].naturalWidth;
-By using argument:
-'&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.24")&gt;'</msg>
-<msg time="2026-11-30T19:59:32.395342" level="INFO">${width} = 320</msg>
-<var>${width}</var>
-<arg>return arguments[0].naturalWidth;</arg>
-<arg>ARGUMENTS</arg>
-<arg>${image}</arg>
-<doc>Executes the given JavaScript code with possible arguments.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.393261" elapsed="0.002100"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.395630" level="INFO">${is_placeholder} = False</msg>
-<var>${is_placeholder}</var>
-<arg>$PLACEHOLDER_IMAGE_MARK in ($src or '')</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.395438" elapsed="0.000206"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.395858" level="INFO">${not_loaded} = False</msg>
-<var>${not_loaded}</var>
-<arg>int($width or 0) == 0</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.395708" elapsed="0.000162"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.396047" level="INFO">${no_src} = False</msg>
-<var>${no_src}</var>
-<arg>not $src</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.395929" elapsed="0.000130"/>
-</kw>
-<if>
-<branch type="IF" condition="${is_placeholder} or ${not_loaded} or ${no_src}">
-<kw name="Append To List" owner="Collections">
-<arg>${broken}</arg>
-<arg>${alt} -&gt; ${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:32.396179" elapsed="0.000012"/>
-</kw>
-<status status="NOT RUN" start="2026-11-30T19:59:32.396094" elapsed="0.000115"/>
-</branch>
-<status status="PASS" start="2026-11-30T19:59:32.396085" elapsed="0.000140"/>
-</if>
-<var name="${image}">&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.24")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:32.387886" elapsed="0.008347"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.398378" level="INFO">${alt} = Sauce Labs Bolt T-Shirt</msg>
-<var>${alt}</var>
-<arg>${image}</arg>
-<arg>alt</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.396341" elapsed="0.002057"/>
-</kw>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.400632" level="INFO">${src} = https://www.saucedemo.com/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg</msg>
-<var>${src}</var>
-<arg>${image}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.398469" elapsed="0.002182"/>
-</kw>
-<kw name="Execute Javascript" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.400804" level="INFO">Executing JavaScript:
-return arguments[0].naturalWidth;
-By using argument:
-'&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.25")&gt;'</msg>
-<msg time="2026-11-30T19:59:32.402486" level="INFO">${width} = 640</msg>
-<var>${width}</var>
-<arg>return arguments[0].naturalWidth;</arg>
-<arg>ARGUMENTS</arg>
-<arg>${image}</arg>
-<doc>Executes the given JavaScript code with possible arguments.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.400729" elapsed="0.001774"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.402763" level="INFO">${is_placeholder} = False</msg>
-<var>${is_placeholder}</var>
-<arg>$PLACEHOLDER_IMAGE_MARK in ($src or '')</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.402578" elapsed="0.000198"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.402984" level="INFO">${not_loaded} = False</msg>
-<var>${not_loaded}</var>
-<arg>int($width or 0) == 0</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.402838" elapsed="0.000158"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.403196" level="INFO">${no_src} = False</msg>
-<var>${no_src}</var>
-<arg>not $src</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.403065" elapsed="0.000142"/>
-</kw>
-<if>
-<branch type="IF" condition="${is_placeholder} or ${not_loaded} or ${no_src}">
-<kw name="Append To List" owner="Collections">
-<arg>${broken}</arg>
-<arg>${alt} -&gt; ${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:32.403325" elapsed="0.000011"/>
-</kw>
-<status status="NOT RUN" start="2026-11-30T19:59:32.403242" elapsed="0.000113"/>
-</branch>
-<status status="PASS" start="2026-11-30T19:59:32.403234" elapsed="0.000136"/>
-</if>
-<var name="${image}">&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.25")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:32.396301" elapsed="0.007078"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.405764" level="INFO">${alt} = Sauce Labs Fleece Jacket</msg>
-<var>${alt}</var>
-<arg>${image}</arg>
-<arg>alt</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.403487" elapsed="0.002298"/>
-</kw>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.407931" level="INFO">${src} = https://www.saucedemo.com/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg</msg>
-<var>${src}</var>
-<arg>${image}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.405856" elapsed="0.002095"/>
-</kw>
-<kw name="Execute Javascript" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.408113" level="INFO">Executing JavaScript:
-return arguments[0].naturalWidth;
-By using argument:
-'&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.26")&gt;'</msg>
-<msg time="2026-11-30T19:59:32.409847" level="INFO">${width} = 640</msg>
-<var>${width}</var>
-<arg>return arguments[0].naturalWidth;</arg>
-<arg>ARGUMENTS</arg>
-<arg>${image}</arg>
-<doc>Executes the given JavaScript code with possible arguments.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.408038" elapsed="0.001826"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.410123" level="INFO">${is_placeholder} = False</msg>
-<var>${is_placeholder}</var>
-<arg>$PLACEHOLDER_IMAGE_MARK in ($src or '')</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.409938" elapsed="0.000198"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.410345" level="INFO">${not_loaded} = False</msg>
-<var>${not_loaded}</var>
-<arg>int($width or 0) == 0</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.410198" elapsed="0.000159"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.410532" level="INFO">${no_src} = False</msg>
-<var>${no_src}</var>
-<arg>not $src</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.410415" elapsed="0.000128"/>
-</kw>
-<if>
-<branch type="IF" condition="${is_placeholder} or ${not_loaded} or ${no_src}">
-<kw name="Append To List" owner="Collections">
-<arg>${broken}</arg>
-<arg>${alt} -&gt; ${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:32.410661" elapsed="0.000011"/>
-</kw>
-<status status="NOT RUN" start="2026-11-30T19:59:32.410578" elapsed="0.000112"/>
-</branch>
-<status status="PASS" start="2026-11-30T19:59:32.410569" elapsed="0.000136"/>
-</if>
-<var name="${image}">&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.26")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:32.403447" elapsed="0.007267"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.413043" level="INFO">${alt} = Sauce Labs Onesie</msg>
-<var>${alt}</var>
-<arg>${image}</arg>
-<arg>alt</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.410819" elapsed="0.002243"/>
-</kw>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.415151" level="INFO">${src} = https://www.saucedemo.com/assets/red-onesie-1200x1500-BrSuq0ic.jpg</msg>
-<var>${src}</var>
-<arg>${image}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.413129" elapsed="0.002041"/>
-</kw>
-<kw name="Execute Javascript" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.415320" level="INFO">Executing JavaScript:
-return arguments[0].naturalWidth;
-By using argument:
-'&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.27")&gt;'</msg>
-<msg time="2026-11-30T19:59:32.417392" level="INFO">${width} = 640</msg>
-<var>${width}</var>
-<arg>return arguments[0].naturalWidth;</arg>
-<arg>ARGUMENTS</arg>
-<arg>${image}</arg>
-<doc>Executes the given JavaScript code with possible arguments.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.415246" elapsed="0.002166"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.417692" level="INFO">${is_placeholder} = False</msg>
-<var>${is_placeholder}</var>
-<arg>$PLACEHOLDER_IMAGE_MARK in ($src or '')</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.417493" elapsed="0.000214"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.417928" level="INFO">${not_loaded} = False</msg>
-<var>${not_loaded}</var>
-<arg>int($width or 0) == 0</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.417774" elapsed="0.000167"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.418127" level="INFO">${no_src} = False</msg>
-<var>${no_src}</var>
-<arg>not $src</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.418003" elapsed="0.000136"/>
-</kw>
-<if>
-<branch type="IF" condition="${is_placeholder} or ${not_loaded} or ${no_src}">
-<kw name="Append To List" owner="Collections">
-<arg>${broken}</arg>
-<arg>${alt} -&gt; ${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:32.418261" elapsed="0.000012"/>
-</kw>
-<status status="NOT RUN" start="2026-11-30T19:59:32.418176" elapsed="0.000116"/>
-</branch>
-<status status="PASS" start="2026-11-30T19:59:32.418167" elapsed="0.000141"/>
-</if>
-<var name="${image}">&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.27")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:32.410780" elapsed="0.007536"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.420743" level="INFO">${alt} = Test.allTheThings() T-Shirt (Red)</msg>
-<var>${alt}</var>
-<arg>${image}</arg>
-<arg>alt</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.418426" elapsed="0.002337"/>
-</kw>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.422874" level="INFO">${src} = https://www.saucedemo.com/assets/red-tatt-1200x1500-E-qp6aYf.jpg</msg>
-<var>${src}</var>
-<arg>${image}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.420832" elapsed="0.002062"/>
-</kw>
-<kw name="Execute Javascript" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.423059" level="INFO">Executing JavaScript:
-return arguments[0].naturalWidth;
-By using argument:
-'&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.28")&gt;'</msg>
-<msg time="2026-11-30T19:59:32.424801" level="INFO">${width} = 640</msg>
-<var>${width}</var>
-<arg>return arguments[0].naturalWidth;</arg>
-<arg>ARGUMENTS</arg>
-<arg>${image}</arg>
-<doc>Executes the given JavaScript code with possible arguments.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.422980" elapsed="0.001842"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.425099" level="INFO">${is_placeholder} = False</msg>
-<var>${is_placeholder}</var>
-<arg>$PLACEHOLDER_IMAGE_MARK in ($src or '')</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.424902" elapsed="0.000211"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.425329" level="INFO">${not_loaded} = False</msg>
-<var>${not_loaded}</var>
-<arg>int($width or 0) == 0</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.425177" elapsed="0.000164"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.425520" level="INFO">${no_src} = False</msg>
-<var>${no_src}</var>
-<arg>not $src</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.425400" elapsed="0.000138"/>
-</kw>
-<if>
-<branch type="IF" condition="${is_placeholder} or ${not_loaded} or ${no_src}">
-<kw name="Append To List" owner="Collections">
-<arg>${broken}</arg>
-<arg>${alt} -&gt; ${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="NOT RUN" start="2026-11-30T19:59:32.425658" elapsed="0.000012"/>
-</kw>
-<status status="NOT RUN" start="2026-11-30T19:59:32.425574" elapsed="0.000114"/>
-</branch>
-<status status="PASS" start="2026-11-30T19:59:32.425565" elapsed="0.000138"/>
-</if>
-<var name="${image}">&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.28")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:32.418385" elapsed="0.007327"/>
-</iter>
-<var>${image}</var>
-<value>@{images}</value>
-<status status="PASS" start="2026-11-30T19:59:32.377057" elapsed="0.048674"/>
-</for>
-<return>
-<value>${broken}</value>
-<status status="PASS" start="2026-11-30T19:59:32.425760" elapsed="0.000022"/>
-</return>
-<msg time="2026-11-30T19:59:32.425835" level="INFO">${broken} = []</msg>
-<var>${broken}</var>
-<doc>Returns the products whose image is defective. An image counts as broken when
-it is the placeholder image, fails to load (naturalWidth = 0) or has no src.
-Returns a list of "&lt;product name&gt; -&gt; &lt;src&gt;" strings.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.372360" elapsed="0.053486"/>
-</kw>
-<kw name="Should Be Empty" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.426327" level="INFO">Length is 0.</msg>
-<arg>${broken}</arg>
-<arg>msg=Broken images for standard_user: ${broken}</arg>
-<doc>Verifies that the given item is empty.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.425996" elapsed="0.000376"/>
-</kw>
-<kw name="Get Product Image Sources" owner="catalog_keywords">
-<kw name="Get WebElements" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.429557" level="INFO">${elements} = [&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.23")&gt;, &lt;selenium.webdriv...</msg>
-<var>${elements}</var>
-<arg>${ITEM_IMAGE}</arg>
-<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.426928" elapsed="0.002649"/>
-</kw>
-<kw name="Create List" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.429762" level="INFO">${sources} = []</msg>
-<var>${sources}</var>
-<doc>Creates and returns a list containing the given items.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.429643" elapsed="0.000137"/>
-</kw>
-<for flavor="IN">
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.432240" level="INFO">${src} = https://www.saucedemo.com/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg</msg>
-<var>${src}</var>
-<arg>${element}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.429922" elapsed="0.002338"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${sources}</arg>
-<arg>${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.432334" elapsed="0.000109"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.23")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:32.429877" elapsed="0.002608"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.436027" level="INFO">${src} = https://www.saucedemo.com/assets/bike-light-1200x1500-DxcZRFOA.jpg</msg>
-<var>${src}</var>
-<arg>${element}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.432632" elapsed="0.003416"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${sources}</arg>
-<arg>${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.436118" elapsed="0.000082"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.24")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:32.432553" elapsed="0.003667"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.439393" level="INFO">${src} = https://www.saucedemo.com/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg</msg>
-<var>${src}</var>
-<arg>${element}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.436316" elapsed="0.003097"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${sources}</arg>
-<arg>${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.439480" elapsed="0.000079"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.25")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:32.436271" elapsed="0.003309"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.442261" level="INFO">${src} = https://www.saucedemo.com/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg</msg>
-<var>${src}</var>
-<arg>${element}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.439673" elapsed="0.002613"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${sources}</arg>
-<arg>${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.442378" elapsed="0.000106"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.26")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:32.439629" elapsed="0.002885"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.444626" level="INFO">${src} = https://www.saucedemo.com/assets/red-onesie-1200x1500-BrSuq0ic.jpg</msg>
-<var>${src}</var>
-<arg>${element}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.442616" elapsed="0.002030"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${sources}</arg>
-<arg>${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.444715" elapsed="0.000080"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.27")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:32.442569" elapsed="0.002247"/>
-</iter>
-<iter>
-<kw name="Get Element Attribute" owner="SeleniumLibrary">
-<msg time="2026-11-30T19:59:32.447214" level="INFO">${src} = https://www.saucedemo.com/assets/red-tatt-1200x1500-E-qp6aYf.jpg</msg>
-<var>${src}</var>
-<arg>${element}</arg>
-<arg>src</arg>
-<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.444909" elapsed="0.002325"/>
-</kw>
-<kw name="Append To List" owner="Collections">
-<arg>${sources}</arg>
-<arg>${src}</arg>
-<doc>Adds `values` to the end of `list`.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.447304" elapsed="0.000095"/>
-</kw>
-<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="930d0c12152a3b3a59ca2ffc6ae45ecd", element="f.320B211A07DCE33A5F00541A39AD2C8D.d.3B0B7FFEF410C07C16B15DEB5FB1CC13.e.28")&gt;</var>
-<status status="PASS" start="2026-11-30T19:59:32.444866" elapsed="0.002555"/>
-</iter>
-<var>${element}</var>
-<value>@{elements}</value>
-<status status="PASS" start="2026-11-30T19:59:32.429814" elapsed="0.017629"/>
-</for>
-<return>
-<value>${sources}</value>
-<status status="PASS" start="2026-11-30T19:59:32.447472" elapsed="0.000020"/>
-</return>
-<msg time="2026-11-30T19:59:32.447548" level="INFO">${sources} = ['https://www.saucedemo.com/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg', 'https://www.saucedemo.com/assets/bike-light-1200x1500-DxcZRFOA.jpg', 'https://www.saucedemo.com/assets/bolt-shirt-1200x1500-...</msg>
-<var>${sources}</var>
-<doc>Returns the src attribute of every product image in the catalog.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.426696" elapsed="0.020865"/>
-</kw>
-<kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.447915" level="INFO">${unique} = 6</msg>
-<var>${unique}</var>
-<arg>len(set($sources))</arg>
-<doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.447704" elapsed="0.000227"/>
-</kw>
-<kw name="Should Be Equal As Integers" owner="BuiltIn">
-<msg time="2026-11-30T19:59:32.448167" level="INFO">Argument types are:
-&lt;class 'int'&gt;
-&lt;class 'str'&gt;</msg>
-<arg>${unique}</arg>
-<arg>${EXPECTED_PRODUCT_COUNT}</arg>
-<doc>Fails if objects are unequal after converting them to integers.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.448049" elapsed="0.000145"/>
+<status status="FAIL" start="2026-12-01T00:05:20.185189" elapsed="0.002014">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </kw>
 <kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
 <doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2026-11-30T19:59:32.448360" elapsed="2.113178"/>
+<status status="PASS" start="2026-12-01T00:05:20.187708" elapsed="0.000000"/>
 </kw>
-<doc>Control for TC-11: the same detection finds no defects for standard_user and
-every product has its own image. Proves TC-11 does not give false positives.</doc>
+<doc>Control for TC-08: the same detection finds no defects for standard_user and
+every product has its own image. Proves TC-08 does not give false positives.</doc>
 <tag>images</tag>
 <tag>positive</tag>
 <tag>regression</tag>
-<status status="PASS" start="2026-11-30T19:59:31.117085" elapsed="3.444779"/>
+<status status="FAIL" start="2026-12-01T00:05:20.184654" elapsed="0.003558">Setup failed:
+Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
 </test>
 <doc>Catalog sorting, product details and problem_user image tests.
-Test cases TC-08 ... TC-11 (see README for mapping to the Test Plan).</doc>
-<status status="PASS" start="2026-11-30T19:58:50.078050" elapsed="44.484404"/>
+Test cases TC-05 ... TC-08 (see README for mapping to the Test Plan).</doc>
+<status status="FAIL" start="2026-12-01T00:05:20.106112" elapsed="0.082646"/>
+</suite>
+<suite id="s1-s3" name="Login" source="C:\Users\Mr. Racist\robot-framework\tests\login.robot">
+<test id="s1-s3-t1" name="TC-01 Positive: Successful Login With Standard User" line="7">
+<kw name="Open Swag Labs Browser" owner="common_keywords" type="SETUP">
+<if>
+<branch type="IF" condition="${HEADLESS}">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<arg>options=add_argument("--headless=new");add_argument("--window-size=1920,1080");add_argument("--no-sandbox")</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.198514" elapsed="0.000000"/>
+</kw>
+<msg time="2026-12-01T00:05:20.198514" level="FAIL">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</msg>
+<status status="FAIL" start="2026-12-01T00:05:20.197981" elapsed="0.000533">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</branch>
+<branch type="ELSE">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.198514" elapsed="0.000000"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.198514" elapsed="0.001006"/>
+</kw>
+<status status="NOT RUN" start="2026-12-01T00:05:20.198514" elapsed="0.001006"/>
+</branch>
+<status status="FAIL" start="2026-12-01T00:05:20.197981" elapsed="0.001539">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</if>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.199520" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-12-01T00:05:20.197981" elapsed="0.001539">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-01T00:05:20.200026" elapsed="0.000000"/>
+</kw>
+<doc>Verify valid credentials navigate to the inventory catalog</doc>
+<tag>positive</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-12-01T00:05:20.196976" elapsed="0.003050">Setup failed:
+Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</test>
+<test id="s1-s3-t2" name="TC-02 Negative: Error Displayed For Locked Out User" line="14">
+<kw name="Open Swag Labs Browser" owner="common_keywords" type="SETUP">
+<if>
+<branch type="IF" condition="${HEADLESS}">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<arg>options=add_argument("--headless=new");add_argument("--window-size=1920,1080");add_argument("--no-sandbox")</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.202628" elapsed="0.000000"/>
+</kw>
+<msg time="2026-12-01T00:05:20.202628" level="FAIL">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</msg>
+<status status="FAIL" start="2026-12-01T00:05:20.201030" elapsed="0.001598">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</branch>
+<branch type="ELSE">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.203634" elapsed="0.000000"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.204139" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-12-01T00:05:20.202628" elapsed="0.001511"/>
+</branch>
+<status status="FAIL" start="2026-12-01T00:05:20.201030" elapsed="0.003109">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</if>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.204139" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-12-01T00:05:20.201030" elapsed="0.003640">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-01T00:05:20.205203" elapsed="0.000000"/>
+</kw>
+<doc>Verify locked account displays appropriate error banner</doc>
+<tag>negative</tag>
+<tag>regression</tag>
+<status status="FAIL" start="2026-12-01T00:05:20.201030" elapsed="0.004173">Setup failed:
+Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</test>
+<test id="s1-s3-t3" name="TC-03 Negative: Empty Credentials Show Required Error" line="21">
+<kw name="Open Swag Labs Browser" owner="common_keywords" type="SETUP">
+<if>
+<branch type="IF" condition="${HEADLESS}">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<arg>options=add_argument("--headless=new");add_argument("--window-size=1920,1080");add_argument("--no-sandbox")</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.207751" elapsed="0.000000"/>
+</kw>
+<msg time="2026-12-01T00:05:20.207751" level="FAIL">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</msg>
+<status status="FAIL" start="2026-12-01T00:05:20.206745" elapsed="0.001006">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</branch>
+<branch type="ELSE">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.208255" elapsed="0.000000"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.208255" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-12-01T00:05:20.207751" elapsed="0.000504"/>
+</branch>
+<status status="FAIL" start="2026-12-01T00:05:20.206745" elapsed="0.001510">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</if>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.208758" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-12-01T00:05:20.206745" elapsed="0.002013">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-01T00:05:20.209332" elapsed="0.000000"/>
+</kw>
+<doc>Verify submitting empty login form shows username error</doc>
+<tag>negative</tag>
+<status status="FAIL" start="2026-12-01T00:05:20.206207" elapsed="0.003125">Setup failed:
+Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</test>
+<test id="s1-s3-t4" name="TC-04 Positive: Logout Via Sidebar Menu" line="28">
+<kw name="Open Swag Labs Browser" owner="common_keywords" type="SETUP">
+<if>
+<branch type="IF" condition="${HEADLESS}">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<arg>options=add_argument("--headless=new");add_argument("--window-size=1920,1080");add_argument("--no-sandbox")</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.211360" elapsed="0.000000"/>
+</kw>
+<msg time="2026-12-01T00:05:20.211360" level="FAIL">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</msg>
+<status status="FAIL" start="2026-12-01T00:05:20.210855" elapsed="0.000505">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</branch>
+<branch type="ELSE">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.211873" elapsed="0.000000"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.211873" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-12-01T00:05:20.211873" elapsed="0.000000"/>
+</branch>
+<status status="FAIL" start="2026-12-01T00:05:20.210855" elapsed="0.001018">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</if>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="NOT RUN" start="2026-12-01T00:05:20.212406" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-12-01T00:05:20.209849" elapsed="0.002557">Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-01T00:05:20.212406" elapsed="0.000000"/>
+</kw>
+<doc>Verify user can log out from the burger menu</doc>
+<tag>menu</tag>
+<tag>positive</tag>
+<status status="FAIL" start="2026-12-01T00:05:20.209849" elapsed="0.002557">Setup failed:
+Invalid IF condition: Evaluating expression '${HEADLESS}' failed: Variable '${HEADLESS}' not found.</status>
+</test>
+<status status="FAIL" start="2026-12-01T00:05:20.190269" elapsed="0.023646"/>
+</suite>
+<status status="FAIL" start="2026-12-01T00:05:18.110996" elapsed="2.103956"/>
 </suite>
 <statistics>
 <total>
-<stat pass="5" fail="0" skip="0">All Tests</stat>
+<stat pass="0" fail="13" skip="0">All Tests</stat>
 </total>
 <tag>
-<stat pass="3" fail="0" skip="0">catalog</stat>
-<stat pass="2" fail="0" skip="0">images</stat>
-<stat pass="1" fail="0" skip="0">known-issue</stat>
-<stat pass="1" fail="0" skip="0">negative</stat>
-<stat pass="4" fail="0" skip="0">positive</stat>
-<stat pass="1" fail="0" skip="0">problem-user</stat>
-<stat pass="1" fail="0" skip="0">product-details</stat>
-<stat pass="4" fail="0" skip="0">regression</stat>
-<stat pass="2" fail="0" skip="0">sorting</stat>
+<stat pass="0" fail="2" skip="0">cart</stat>
+<stat pass="0" fail="3" skip="0">catalog</stat>
+<stat pass="0" fail="2" skip="0">checkout</stat>
+<stat pass="0" fail="2" skip="0">images</stat>
+<stat pass="0" fail="1" skip="0">known-issue</stat>
+<stat pass="0" fail="1" skip="0">menu</stat>
+<stat pass="0" fail="4" skip="0">negative</stat>
+<stat pass="0" fail="9" skip="0">positive</stat>
+<stat pass="0" fail="1" skip="0">problem-user</stat>
+<stat pass="0" fail="1" skip="0">product-details</stat>
+<stat pass="0" fail="8" skip="0">regression</stat>
+<stat pass="0" fail="3" skip="0">smoke</stat>
+<stat pass="0" fail="2" skip="0">sorting</stat>
 </tag>
 <suite>
-<stat name="Catalog" id="s1" pass="5" fail="0" skip="0">Catalog</stat>
+<stat name="Tests" id="s1" pass="0" fail="13" skip="0">Tests</stat>
+<stat name="Cart And Checkout" id="s1-s1" pass="0" fail="4" skip="0">Tests.Cart And Checkout</stat>
+<stat name="Catalog" id="s1-s2" pass="0" fail="5" skip="0">Tests.Catalog</stat>
+<stat name="Login" id="s1-s3" pass="0" fail="4" skip="0">Tests.Login</stat>
 </suite>
 </statistics>
 <errors>
-<msg time="2026-11-30T19:59:17.072483" level="WARN">Unable to configure the Chrome sandbox: setup.exe exited with exit code: 78</msg>
 </errors>
 </robot>
