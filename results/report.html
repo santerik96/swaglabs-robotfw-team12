@@ -5,7 +5,7 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="-1">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta content="Robot Framework 7.5.1 (Python 3.11.9 on win32)" name="Generator">
+<meta content="Robot Framework 7.5.1 (Python 3.15.1 on win32)" name="Generator">
 <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKcAAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAAqAAAAAAAAAAAAAAAAAAAALIAAAD/AAAA4AAAANwAAADcAAAA3AAAANwAAADcAAAA3AAAANwAAADcAAAA4AAAAP8AAACxAAAAAAAAAKYAAAD/AAAAuwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC/AAAA/wAAAKkAAAD6AAAAzAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAN8AAAD/AAAA+gAAAMMAAAAAAAAAAgAAAGsAAABrAAAAawAAAGsAAABrAAAAawAAAGsAAABrAAAADAAAAAAAAADaAAAA/wAAAPoAAADDAAAAAAAAAIsAAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAANEAAAAAAAAA2gAAAP8AAAD6AAAAwwAAAAAAAAAAAAAAMgAAADIAAAAyAAAAMgAAADIAAAAyAAAAMgAAADIAAAAFAAAAAAAAANoAAAD/AAAA+gAAAMMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADaAAAA/wAAAPoAAADDAAAAAAAAADwAAAB8AAAAAAAAAGAAAABcAAAAAAAAAH8AAABKAAAAAAAAAAAAAAAAAAAA2gAAAP8AAAD6AAAAwwAAAAAAAADCAAAA/wAAACkAAADqAAAA4QAAAAAAAAD7AAAA/wAAALAAAAAGAAAAAAAAANoAAAD/AAAA+gAAAMMAAAAAAAAAIwAAAP4AAAD/AAAA/wAAAGAAAAAAAAAAAAAAAMkAAAD/AAAAigAAAAAAAADaAAAA/wAAAPoAAADDAAAAAAAAAAAAAAAIAAAAcAAAABkAAAAAAAAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAA2gAAAP8AAAD7AAAAywAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAN4AAAD/AAAAqwAAAP8AAACvAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALIAAAD/AAAAsgAAAAAAAAC5AAAA/wAAAMoAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMkAAAD/AAAAvAAAAAAAAAAAAAAAAAAAAKwAAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAArQAAAAAAAAAAwAMAAIABAAAf+AAAP/wAAD/8AAAgBAAAP/wAAD/8AAA//AAAJIwAADHEAAA//AAAP/wAAB/4AACAAQAAwAMAAA==">
 <style media="all">
 :root {
@@ -1918,22 +1918,22 @@ storage = function () {
 window.output = {};
 </script>
 <script type="text/javascript">
-window.output["suite"] = [1,2,3,0,[],[1,0,16218],[[4,5,6,0,[],[1,38,16178],[],[[7,0,8,[9,10],[],[1,323,5195],[]],[11,0,12,[13,14],[],[1,5519,3471],[]],[15,0,16,[13],[],[1,8990,3421],[]],[17,0,18,[19,9],[],[1,12412,3804],[]]],[],[4,4,0,0]]],[],[],[4,4,0,0]];
+window.output["suite"] = [1,2,3,4,[],[1,0,44484],[],[[5,0,6,[7,8,9,10],[],[1,142,30485],[]],[11,0,12,[7,8,9,10],[],[1,30628,3463],[]],[13,0,14,[7,8,15,9],[],[1,34091,3476],[]],[16,0,17,[18,19,20,21],[],[1,37567,3471],[]],[22,0,23,[18,8,9],[],[1,41039,3445],[]]],[],[5,5,0,0]];
 </script>
 <script type="text/javascript">
 window.output["strings"] = [];
 </script>
 <script type="text/javascript">
-window.output["strings"] = window.output["strings"].concat(["*","*Tests","*C:\\Users\\Mr. Racist\\robot-framework\\tests","*../tests","*Login","*C:\\Users\\Mr. Racist\\robot-framework\\tests\\login.robot","*../tests/login.robot","*TC-01 Positive: Successful Login With Standard User","*<p>Verify valid credentials navigate to the inventory catalog\x3c/p>","*positive","*smoke","*TC-02 Negative: Error Displayed For Locked Out User","*<p>Verify locked account displays appropriate error banner\x3c/p>","*negative","*regression","*TC-03 Negative: Empty Credentials Show Required Error","*<p>Verify submitting empty login form shows username error\x3c/p>","*TC-04 Positive: Logout Via Sidebar Menu","*<p>Verify user can log out from the burger menu\x3c/p>","*menu"]);
+window.output["strings"] = window.output["strings"].concat(["*","*Catalog","*C:\\Users\\fredi\\Documents\\VSC\\swaglabs-robotfw-team12\\tests\\catalog.robot","*../tests/catalog.robot","*<p>Catalog sorting, product details and problem_user image tests. Test cases TC-08 ... TC-11 (see README for mapping to the Test Plan).\x3c/p>","*TC-08 Positive: Sort Products By Price Low To High","*<p>Test Plan TS-03 / TC-03. Sorting by \"Price (low to high)\" lists the prices in ascending numeric order. Non-strict: two products cost $15.99.\x3c/p>","*catalog","*positive","*regression","*sorting","*TC-09 Positive: Sort Products By Name Z To A","*<p>Sorting by \"Name (Z to A)\" lists the product names in reverse alphabetical order.\x3c/p>","*TC-10 Positive: Product Details Page Matches Catalog Title And Price","*<p>Opening a single product shows the same name and price as the catalog card.\x3c/p>","*product-details","*TC-11 Negative: Broken Product Images Are Detected For problem_user","*<p>Special case. problem_user is a deliberately glitchy persona: every product shows the same placeholder image instead of its own picture. The test PASSES when this defect is detected (all products are flagged), and acts as a regression guard for the detection logic. Control case: TC-11a.\x3c/p>","*images","*known-issue","*negative","*problem-user","*TC-11a Control: standard_user Has No Broken Product Images","*<p>Control for TC-11: the same detection finds no defects for standard_user and every product has its own image. Proves TC-11 does not give false positives.\x3c/p>"]);
 </script>
 <script type="text/javascript">
-window.output["stats"] = [[{"elapsed":"00:00:16","fail":0,"label":"All Tests","pass":4,"skip":0}],[{"elapsed":"00:00:04","fail":0,"label":"menu","pass":1,"skip":0},{"elapsed":"00:00:07","fail":0,"label":"negative","pass":2,"skip":0},{"elapsed":"00:00:09","fail":0,"label":"positive","pass":2,"skip":0},{"elapsed":"00:00:03","fail":0,"label":"regression","pass":1,"skip":0},{"elapsed":"00:00:05","fail":0,"label":"smoke","pass":1,"skip":0}],[{"elapsed":"00:00:16","fail":0,"id":"s1","label":"Tests","name":"Tests","pass":4,"skip":0},{"elapsed":"00:00:16","fail":0,"id":"s1-s1","label":"Tests.Login","name":"Login","pass":4,"skip":0}]];
+window.output["stats"] = [[{"elapsed":"00:00:44","fail":0,"label":"All Tests","pass":5,"skip":0}],[{"elapsed":"00:00:37","fail":0,"label":"catalog","pass":3,"skip":0},{"elapsed":"00:00:07","fail":0,"label":"images","pass":2,"skip":0},{"elapsed":"00:00:03","fail":0,"label":"known-issue","pass":1,"skip":0},{"elapsed":"00:00:03","fail":0,"label":"negative","pass":1,"skip":0},{"elapsed":"00:00:41","fail":0,"label":"positive","pass":4,"skip":0},{"elapsed":"00:00:03","fail":0,"label":"problem-user","pass":1,"skip":0},{"elapsed":"00:00:03","fail":0,"label":"product-details","pass":1,"skip":0},{"elapsed":"00:00:41","fail":0,"label":"regression","pass":4,"skip":0},{"elapsed":"00:00:34","fail":0,"label":"sorting","pass":2,"skip":0}],[{"elapsed":"00:00:44","fail":0,"id":"s1","label":"Catalog","name":"Catalog","pass":5,"skip":0}]];
 </script>
 <script type="text/javascript">
-window.output["baseMillis"] = 1796054002693;
+window.output["baseMillis"] = 1796061530078;
 </script>
 <script type="text/javascript">
-window.output["generated"] = 16228;
+window.output["generated"] = 44507;
 </script>
 <script type="text/javascript">
 window.output["expand_keywords"] = null;

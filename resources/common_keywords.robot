@@ -4,8 +4,14 @@ Resource    ../variables/test_variables.robot
 
 *** Keywords ***
 Open Swag Labs Browser
-    Open Browser    ${URL}    ${BROWSER}
-    Maximize Browser Window
+    # Run headless (e.g. in CI) with: --variable HEADLESS:True
+    IF    ${HEADLESS}
+        Open Browser    ${URL}    ${BROWSER}
+        ...    options=add_argument("--headless=new");add_argument("--window-size=1920,1080");add_argument("--no-sandbox")
+    ELSE
+        Open Browser    ${URL}    ${BROWSER}
+        Maximize Browser Window
+    END
     Set Selenium Implicit Wait    5s
 
 Login With Credentials
