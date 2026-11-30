@@ -10,3 +10,5 @@ ${INPUT_PASSWORD}       css:[data-test="password"]
 ${BTN_LOGIN}            css:[data-test="login-button"]
 ${ERROR_BANNER}         css:[data-test="error"]
 ${INVENTORY_LIST}       css:.inventory_list
+
+${HEADLESS}              ${False}
